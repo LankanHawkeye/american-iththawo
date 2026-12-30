@@ -1,6 +1,6 @@
-AMERICAN ITHTHAWO BAND SONGBOOK — VERSION 11
+AMERICAN ITHTHAWO BAND SONGBOOK — VERSION 12
 
-5 sessions, 27 indexed songs, Sinhala source sheet images, section navigation,
+6 sessions, 41 indexed songs, Sinhala source sheet images, section navigation,
 large scroll controls, nonstop Next Song, private progress meter, and MIDI tab.
 
 GITHUB PAGES DEPLOYMENT
@@ -25,3 +25,8 @@ source sheets. Reset returns to the original notation exactly.
 Completion is saved locally per browser/device. This build does not contain a
 Firebase or other synchronization service, so choices are not shared live between
 phones. The original V10 mobile compatibility audio is preserved in piano.html.
+
+NEW IN V12: SESSION 1 (14 songs, 15 sheet pages including two-page Perfect).
+All earlier session IDs and completion data remain unchanged.
+Source Session 1 index has G* / A* annotations; reader uses sheet key G / A.
+The cropped index rows preserve the original key markings.
