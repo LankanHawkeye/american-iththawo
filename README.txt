@@ -1,32 +1,15 @@
-AMERICAN ITHTHAWO BAND SONGBOOK — VERSION 12
+AMERICAN ITHTHAWO — V13 CHORD DISPLAY UPDATE
 
-6 sessions, 41 indexed songs, Sinhala source sheet images, section navigation,
-large scroll controls, nonstop Next Song, private progress meter, and MIDI tab.
+GitHub Pages: upload index.html, catalog.js, piano.html, and all files in assets/ to your repository root. Keep assets/ filenames and directory structure unchanged.
 
-GITHUB PAGES DEPLOYMENT
-1. Extract the ZIP file.
-2. Upload everything inside american_iththawo_site_v11/ into your GitHub repository
-   root, including index.html, piano.html, catalog.js and the assets/ folder.
-3. Make sure GitHub Pages is set to Deploy from a branch: main, / (root).
-4. Commit; refresh after deployment.
+Compared with V12:
+- A transposed notation page uses the new assets/*_transpose.webp versions with all original red/brown chord ink removed.
+- Recognized chord names appear GREEN and are transposed by +/- 1 semitone each tap.
+- Additional missing labels have been recovered conservatively by matching source glyphs.
+- When a chord cannot be recognized confidently, its location is marked by a GREEN '?' button. Tap the marker and enter the ORIGINAL chord (not transposed) to correct it. You can also tap any green chord to correct an inaccurate detection.
+- Those manual corrections are saved only in the current browser's local storage, not shared across devices. They are NOT written back to catalog.js.
+- Reset restores the original unchanged sheet image.
 
-For terminal git publishing (inside the extracted directory):
-  git init
-  git add .
-  git commit -m "Add sessions songbook"
-  git branch -M main
-  git remote add origin https://github.com/YOUR-USERNAME/YOUR-REPO.git
-  git push -u origin main
+IMPORTANT: Automatic recognition is not comprehensive; 897 candidate symbols need manual review across all six sessions. Do not rely on unverified transposition during a live performance. The black/gray chord text in the two-page English 'Perfect' sheet is not recolored/transposed by the red-ink pass.
 
-CAUTION — SCANNED PDF CHORDS: +/− transposition is a preview based on OCR-recognized
-chord labels. Some chord labels may not transpose; check the result against the
-source sheets. Reset returns to the original notation exactly.
-
-Completion is saved locally per browser/device. This build does not contain a
-Firebase or other synchronization service, so choices are not shared live between
-phones. The original V10 mobile compatibility audio is preserved in piano.html.
-
-NEW IN V12: SESSION 1 (14 songs, 15 sheet pages including two-page Perfect).
-All earlier session IDs and completion data remain unchanged.
-Source Session 1 index has G* / A* annotations; reader uses sheet key G / A.
-The cropped index rows preserve the original key markings.
+MIDI piano remains unchanged. Session/song identifiers and local progress are preserved.
