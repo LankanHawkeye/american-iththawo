@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#100624"><meta name="description" content="American Iththawo band songbook — Sinhala lyrics, chords, session setlists, transposition and MIDI piano.">
-<title>American Iththawo · Live Band Dashboard V14</title>
+<title>American Iththawo · Live Band Dashboard V16</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
 :root{color-scheme:dark;--bg:#0a061d;--panel:#17102e;--panel2:#221237;--line:#77418a;--ink:#fff7ff;--dim:#c1accf;--cyan:#11eaff;--pink:#ff30bd;--gold:#ffcf52;--green:#83ffbd;--safe-top:env(safe-area-inset-top,0px)}
@@ -19,15 +19,58 @@ dialog{background:linear-gradient(140deg,#23133c,#120b29);color:#fff;border:1px 
 @media(max-width:850px){.performance{grid-template-columns:1fr}.section-panel{position:sticky;top:69px;z-index:45;max-height:none;overflow-x:auto;overflow-y:hidden;display:flex;align-items:center;gap:6px;border-radius:12px;white-space:nowrap;padding:8px}.section-label{display:none}.section-chip{width:auto;flex:0 0 auto;min-height:48px;margin:0;min-width:68px;text-align:center}.hero{height:clamp(118px,30vw,225px)}.column-pair{display:block}.column-pair .sheet-surface{margin-bottom:14px}}
 @media(max-width:600px){.session-grid{grid-template-columns:1fr}.session-tile:nth-child(5){grid-column:auto}.session-tile{min-height:175px}.tile-title{max-width:100%;font-size:23px;margin:15px 0}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:20px}.brand{font-size:11px}.brand span{font-size:8px}.tab{min-height:45px;padding:0 12px}.tabs{gap:5px}.hero-caption{font-size:9px;letter-spacing:.1em}.wrap{padding:14px 11px 24px}.reader-header{padding:13px}.reader-head-bottom{gap:9px}.key-chip{font-size:14px}.transpose{width:100%;justify-content:center}.reader-layout{width:100%;justify-content:center}.reader-layout button{flex:1}.float-nav{right:5px;bottom:max(12px,env(safe-area-inset-bottom,0px))}.float-nav button{width:56px;height:67px;font-size:29px;border-radius:13px}.song-item{gap:7px;padding:8px;min-height:77px}.song-index{font-size:17px;min-width:22px}.song-key{font-size:13px;min-width:28px;padding:7px 4px}.song-source{max-height:58px}.note{font-size:11px}.midi-container{padding:5px}.midi-frame{min-height:600px;height:calc(100dvh - 66px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* V16: one unbroken musical section at a time */
+.section-status{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;background:linear-gradient(110deg,#2a0d42,#0c223d);border:1px solid #8853bc;border-radius:19px;padding:16px 20px 14px;margin-bottom:7px;scroll-margin-top:86px;box-shadow:0 5px 25px #0a062c77}
+.section-status h2{font-size:clamp(24px,3.2vw,37px);margin:4px 0 3px;line-height:1.15;color:#fff4fc}
+.section-meta{font-size:11px;font-weight:900;letter-spacing:.15em;color:#8df9ff}
+.section-page-label{font-size:12px;color:#cbbbdc}
+.section-progress-track{height:6px;background:#221b44;border-radius:20px;margin:0 0 13px;overflow:hidden}
+.section-progress-track>div{height:100%;background:linear-gradient(90deg,#ff4ec9,#14eafa);box-shadow:0 0 16px #15f3f0;transition:width .18s ease}
+.section-performance{grid-template-columns:minmax(180px,225px) minmax(0,1fr);scroll-margin-top:80px}
+.section-performance .section-panel{top:90px}
+.section-performance .section-chip{min-height:64px;display:flex;align-items:center;gap:12px;font-size:16px;padding:10px 13px;line-height:1.2;margin-bottom:9px}
+.section-performance .section-chip.active{background:linear-gradient(115deg,#13e5fb,#8ffcf3);color:#071428;border-color:#06f9fc;box-shadow:0 0 16px #24eaf34d}
+.section-number{font-size:12px;color:#e2a8ff;font-weight:900;min-width:25px}
+.section-chip.active .section-number{color:#19546a}
+.section-sheet{max-width:1060px;margin:0 auto}
+.section-surface{margin:0 auto 13px}
+.section-movers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.section-move{min-height:95px;display:flex;align-items:center;justify-content:space-between;gap:12px;border:2px solid #8761ab;background:linear-gradient(125deg,#28173d,#1c1238);color:white;padding:15px 20px;border-radius:18px;font-weight:900;font-size:13px;text-align:left;letter-spacing:.07em}
+.section-move strong{display:block;font-size:clamp(18px,2vw,23px);margin-top:4px;letter-spacing:normal;line-height:1.17}
+.section-move.next{background:linear-gradient(115deg,#ff33b8,#9820b3);border-color:#ff85d1;color:#fff}
+.section-move.previous{border-color:#57bada}
+.move-arrow{font-size:34px;line-height:1;color:#aafaff}
+.section-move.next .move-arrow{color:white}
+.section-performance .sheet-viewport{overflow-x:visible}
+.section-performance .section-surface{max-width:100%;}
+.section-performance .section-sheet .sheet-surface img{width:100%;height:auto;}
+@media(max-width:850px){
+ .section-performance{grid-template-columns:1fr;gap:10px}
+ .section-performance .section-panel{top:65px;overflow-x:auto;overflow-y:hidden;display:flex;white-space:nowrap;gap:7px;padding:8px;max-height:none;scrollbar-width:thin}
+ .section-performance .section-chip{min-height:57px;min-width:120px;width:auto;flex:0 0 auto;margin:0;font-size:14px;justify-content:center}
+ .section-performance .section-chip.active{min-width:132px}
+}
+@media(max-width:600px){
+ .section-status{padding:14px 12px;gap:9px}
+ .section-status .btn{min-height:44px;padding:9px 11px}
+ .section-movers{gap:8px}
+ .section-move{min-height:88px;padding:12px 11px;gap:5px;font-size:10px;border-radius:13px}
+ .section-move strong{font-size:16px}
+ .section-move .move-arrow{font-size:24px}
+ .section-performance .section-panel{position:sticky;top:65px;z-index:44}
+ .section-performance .sheet-viewport{padding:0}
+}
+
 </style></head>
 <body>
 <div class="hero"><div class="hero-caption">✦ BAND SESSIONS · LYRICS · CHORDS · MIDI PIANO</div></div>
 <nav class="nav"><div class="brand">AMERICAN ITHTHAWO<span>LIVE MUSIC DASHBOARD</span></div><div class="tabs"><button id="tabSessions" class="tab active" type="button">♫ Sessions</button><button id="tabMidi" class="tab" type="button">🎹 MIDI Piano</button></div></nav>
 <main id="sessionsPane"><div class="wrap" id="app"></div></main>
 <main id="midiPane" class="hidden"><div class="midi-container"><iframe id="midiFrame" class="midi-frame" title="Original American Iththawo MIDI Piano Studio" allow="autoplay"></iframe></div></main>
-<div id="scrollNav" class="float-nav hidden"><button type="button" aria-label="Scroll up" title="Scroll up" id="scrollUp">↑<span>SCROLL UP</span></button><button type="button" aria-label="Scroll down" title="Scroll down" class="down" id="scrollDown">↓<span>SCROLL DOWN</span></button></div>
+<div id="scrollNav" class="float-nav hidden"><button type="button" aria-label="Scroll up or previous section" title="Scroll up / previous section" id="scrollUp">↑<span>UP / PREV</span></button><button type="button" aria-label="Scroll down or next section" title="Scroll down / next section" class="down" id="scrollDown">↓<span>DOWN / NEXT</span></button></div>
 <dialog id="playedDialog"><h2 id="playedTitle">Played songs</h2><div id="playedItems" class="played-list"></div><button class="btn btn-cyan" id="closePlayed">Close</button></dialog>
-<footer class="footer" id="foot">AMERICAN ITHTHAWO · V14 · Setlist progress is saved privately on this device · Original sheet images from uploaded PDFs</footer>
+<footer class="footer" id="foot">AMERICAN ITHTHAWO · V16 · Setlist progress is saved privately on this device · Original sheet images from uploaded PDFs</footer>
 <script src="catalog.js"></script>
 <script>
 'use strict';
@@ -58,7 +101,7 @@ function chordId(page,t){return `${sid}:${songIndex}:${page}:${t.x}:${t.y}`;}
 function originalChord(page,t){let key=chordId(page,t);return Object.prototype.hasOwnProperty.call(chordFixes,key)?chordFixes[key]:t.t;}
 function editChord(pi,idx){const pg=sessions[sid].songs[songIndex].sheet[pi],t=pg.chords[idx];if(!t)return;const orig=originalChord(pg.page,t);const answer=window.prompt('Original chord from the source sheet (for example: A, F#m, Bb, G/B). Enter the original chord, NOT the transposed chord. Use a dash (-) to hide this marker.',orig==='?'?'':orig);if(answer===null)return;const next=answer.trim().replace(/\s+/g,'');if(next!=='-'&&next!==''&&!/^[A-G](?:#|b)?[a-zA-Z0-9+°()#b]*(?:\/[A-G](?:#|b)?[a-zA-Z0-9+°()]*)?(?:[-|][A-G](?:#|b)?[a-zA-Z0-9+°()]*)*$/.test(next)){window.alert('Please enter a valid chord such as A, F#m, Bb, G/B, D7, or a dash (-) to hide the marker.');return;}chordFixes[chordId(pg.page,t)]=(next===''||next==='-')?'':next;try{localStorage.setItem(chordFixKey,JSON.stringify(chordFixes))}catch(e){}render(false);}
 
-let view='overview',sid=0,songIndex=0,shift=0,layout=window.matchMedia('(max-width:700px)').matches?'columns':'page',midiLoaded=false;
+let view='overview',sid=0,songIndex=0,shift=0,currentSection=0,midiLoaded=false;
 let completed={};try{completed=JSON.parse(localStorage.getItem('iththawo_played_v11')||'{}')||{}}catch(e){completed={}}
 const saved=(s,i)=>Boolean(completed[`${s}:${i}`]);
 function persist(){try{localStorage.setItem('iththawo_played_v11',JSON.stringify(completed))}catch(e){}}
@@ -66,13 +109,13 @@ function playedCount(si){return sessions[si].songs.filter((s,i)=>saved(si,i)).le
 function percent(si){return Math.round(100*playedCount(si)/sessions[si].songs.length)}
 function gauge(si){const val=percent(si);return `<div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${val}"><div style="width:${val}%"></div></div><div class="meter-row"><span>❤ SESSION HEALTH · ${val}%</span><span>${playedCount(si)} of ${sessions[si].songs.length} songs played</span></div>`}
 function openSession(i){sid=i;view='session';location.hash=`sessions/${i}`;render(true)}
-function openSong(i){songIndex=i;view='reader';shift=0;location.hash=`sessions/${sid}/${i}`;render(true)}
+function openSong(i){songIndex=i;view='reader';shift=0;currentSection=0;location.hash=`sessions/${sid}/${i}`;render(true)}
 function backToSession(){view='session';location.hash=`sessions/${sid}`;render(true)}
 function goOverview(){view='overview';location.hash='sessions';render(true)}
 function markSong(i,done){completed[`${sid}:${i}`]=done;persist();render(false)}
 function selectTab(which){const isMidi=which==='midi';$('tabSessions').classList.toggle('active',!isMidi);$('tabMidi').classList.toggle('active',isMidi);$('sessionsPane').classList.toggle('hidden',isMidi);$('midiPane').classList.toggle('hidden',!isMidi);$('foot').classList.toggle('hidden',isMidi);$('scrollNav').classList.toggle('hidden',isMidi||view!=='reader');if(isMidi&&!midiLoaded){$('midiFrame').src='piano.html';midiLoaded=true;}if(!isMidi)render(false);}
 function render(scroll){const app=$('app');if(view==='overview')app.innerHTML=renderOverview();else if(view==='session')app.innerHTML=renderSession();else app.innerHTML=renderReader();$('scrollNav').classList.toggle('hidden',view!=='reader'||!$('midiPane').classList.contains('hidden'));if(scroll)window.scrollTo({top:0,behavior:'instant'});}
-function renderOverview(){let total=sessions.reduce((n,s)=>n+s.songs.length,0);return `<div class="eyebrow">Your digital band songbook</div><h1 class="heading">Choose a Session</h1><p class="subtitle">Open a session, select a song and read its original Sinhala lyrics and chords. Every musician can choose independently on their own device.</p><div class="stats"><div class="stat"><small>Available sessions</small><b>${sessions.length}</b></div><div class="stat"><small>Songs indexed</small><b>${total}</b></div><div class="stat"><small>Completed locally</small><b>${Object.entries(completed).filter(([k,v])=>v&&/^\d+:\d+$/.test(k)).length}</b></div></div><div class="session-grid">${[5,0,1,2,3,4].map((i,order)=>{const s=sessions[i];return `<button class="session-tile ${i===5?'featured':''}" onclick="openSession(${i})"><div class="session-top"><span class="session-no">COLLECTION ${String(order+1).padStart(2,'0')}</span>${s.nonstop?'<span class="pill">NONSTOP</span>':'<span class="pill">SONGBOOK</span>'}</div><div class="tile-title">${esc(s.name)}</div>${gauge(i)}</button>`}).join('')}</div><p class="note" style="margin-top:23px">♫ Your MIDI piano and falling notes are available in the separate <b>MIDI Piano</b> tab. Completion tracking is private to this browser; it is not yet synchronized between members.</p>`}
+function renderOverview(){let total=sessions.reduce((n,s)=>n+s.songs.length,0);return `<div class="eyebrow">Your digital band songbook</div><h1 class="heading">Choose a Session</h1><p class="subtitle">Open a session, select a song and read its original Sinhala lyrics and chords. Every musician can choose independently on their own device.</p><div class="stats"><div class="stat"><small>Available sessions</small><b>${sessions.length}</b></div><div class="stat"><small>Songs indexed</small><b>${total}</b></div><div class="stat"><small>Completed locally</small><b>${Object.entries(completed).filter(([k,v])=>v&&/^\d+:\d+$/.test(k)).length}</b></div></div><div class="session-grid">${[5,6,0,1,2,3,4].map((i,order)=>{const s=sessions[i];return `<button class="session-tile ${i===5?'featured':''}" onclick="openSession(${i})"><div class="session-top"><span class="session-no">COLLECTION ${String(order+1).padStart(2,'0')}</span>${s.nonstop?'<span class="pill">NONSTOP</span>':'<span class="pill">SONGBOOK</span>'}</div><div class="tile-title">${esc(s.name)}</div>${gauge(i)}</button>`}).join('')}</div><p class="note" style="margin-top:23px">♫ Your MIDI piano and falling notes are available in the separate <b>MIDI Piano</b> tab. Completion tracking is private to this browser; it is not yet synchronized between members.</p>`}
 function renderSession(){let s=sessions[sid];return `<div class="crumb"><button class="back" onclick="goOverview()">← All sessions</button><span class="muted">/ ${esc(s.name)}</span></div><div class="session-head"><span class="eyebrow">${s.nonstop?'Continuous medley · Play in order':'Song notation session'}</span><h1>${esc(s.name)}</h1><p class="muted">${s.songs.length} songs · Original Sinhala/English sheet notation and musical keys</p>${gauge(sid)}<div class="head-actions"><button class="btn btn-cyan big-btn" onclick="openSong(0)">▶ ${s.nonstop?'Start nonstop':'Open first song'}</button><button class="btn big-btn" onclick="openPlayed()">☑ Played songs (${playedCount(sid)})</button></div></div><h2>Song index</h2><div class="song-list">${s.songs.map((song,i)=>`<button class="song-item ${saved(sid,i)?'done':''}" onclick="openSong(${i})" title="Open ${esc(song.title)}"><span class="song-index">${String(i+1).padStart(2,'0')}</span><span class="song-img-wrap"><img class="song-source" src="${img(song.rowImage)}" alt="${esc(song.title)} · ${esc(song.key)}" loading="lazy"></span><span class="song-key" title="${song.indexKey&&song.indexKey!==song.key?`Index displays ${esc(song.indexKey)}; notation sheet uses ${esc(song.key)}`:esc(song.key)}">${esc(song.indexKey||song.key)}</span><span class="song-check">${saved(sid,i)?'✓':'›'}</span></button>`).join('')}</div><p class="note" style="margin-top:17px">Each row is preserved from the uploaded session index. On nonstop sets, use the Next Song button inside the notation reader to follow the printed order.</p>`}
 const SHARP=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],FLAT=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'];
 const PC={C:0,'C#':1,Db:1,D:2,'D#':3,Eb:3,E:4,F:5,'F#':6,Gb:6,G:7,'G#':8,Ab:8,A:9,'A#':10,Bb:10,B:11};
@@ -82,6 +125,9 @@ function transposeChord(input,amount){
  const names=preferFlat?FLAT:SHARP;
  const tr=root=>names[((PC[root]+amount)%12+12)%12];
  return String(input).split(/([|–-])/).map(part=>{
+  const parenBass=/^([A-G](?:#|b)?)([^/]*?)\/\(([A-G](?:#|b)?)([a-zA-Z0-9#]*)\)$/.exec(part);
+  if(parenBass&&PC[parenBass[1]]!==undefined&&PC[parenBass[3]]!==undefined)
+    return tr(parenBass[1])+parenBass[2]+'/('+tr(parenBass[3])+parenBass[4]+')';
   const m=/^([A-G](?:#|b)?)([^/]*)(?:\/([A-G](?:#|b)?)(.*))?$/.exec(part);
   if(!m||PC[m[1]]===undefined)return part;
   return tr(m[1])+m[2]+(m[3]&&PC[m[3]]!==undefined?'/'+tr(m[3])+(m[4]||''):'');
@@ -90,49 +136,63 @@ function transposeChord(input,amount){
 function transposeKey(k,n){return transposeChord(k,n)}
 function textLink(song){return esc(song.title)}
 function countUnverified(song){return song.sheet.reduce((acc,pg)=>acc+pg.chords.filter(t=>originalChord(pg.page,t)==='?').length,0)}
-function renderReader(){const s=sessions[sid],song=s.songs[songIndex],next=s.songs[songIndex+1],done=saved(sid,songIndex),val=transposeKey(song.key,shift),sections=song.sheet.flatMap((pg,pi)=>pg.sections.map((q,j)=>({...q,pi,j}))),sectionButtons=sections.map(q=>`<button class="section-chip" onclick="jumpSection(${q.pi},${q.j})">${esc(q.title)}</button>`).join('');const original=shift===0;
-return `<div class="crumb"><button class="back" onclick="backToSession()">← ${esc(s.name)}</button><span class="muted">Song ${songIndex+1} of ${s.songs.length}</span></div>
-<div class="reader-header"><div class="reader-head-top"><div><div class="eyebrow">${s.nonstop?'♪ Nonstop sequence':'♪ Song notation'} · ${esc(s.name)}</div><h1 class="reader-title">${esc(song.title)}</h1><div class="muted">Notation key: ${esc(song.key)}${song.indexKey&&song.indexKey!==song.key?` · Index ${esc(song.indexKey)}`:""} · Sheet ${songIndex+1}/${s.songs.length}${song.pages.length>1?' · '+song.pages.length+' pages':''}</div></div><div class="key-chip" id="keyChip">KEY ${esc(val)}</div></div>
-<div class="reader-head-bottom"><div class="transpose"><button onclick="changeTranspose(-1)" aria-label="Transpose one semitone down">−</button><strong id="semitoneLabel">${shift>0?'+':''}${shift} semitones</strong><button onclick="changeTranspose(1)" aria-label="Transpose one semitone up">+</button><button class="reset" onclick="changeTranspose(-shift)">RESET</button></div>
-<div class="reader-layout"><button class="btn layout-opt ${layout==='page'?'active':''}" onclick="changeLayout('page')">▣ Page</button><button class="btn layout-opt ${layout==='columns'?'active':''}" onclick="changeLayout('columns')">▥ Columns</button></div>
-<button class="btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'✓ Mark played'}</button></div></div>
-${!original?`<p class="note chord-help" style="margin-bottom:13px"><b>Transpose mode:</b> the original <span class="legend-green">printed chord symbols are hidden</span> and replacement chords are displayed in <span class="legend-green">green</span>. Tap a green chord to correct its <b>original</b> name. <b>?</b> means the source chord could not be read confidently—tap it to identify it. <b>${countUnverified(song)} chord markers need review.</b> ${song.sheet.every(p=>p.verifiedChordMap)?'This chart uses manually checked black chord positions from the original G-major notation.':''} Your corrections are saved in this browser. Please check the transposed chords before a performance; RESET shows the unchanged original sheet.</p>`:''}
-<div class="performance"><aside class="section-panel"><div class="section-label">JUMP TO</div><button class="section-chip" onclick="jumpTop()">↑ Top</button>${sectionButtons}</aside><div class="sheet-viewport"><div id="sheetPages" class="sheet-pages ${layout==='columns'?'column-mode':''}">${renderPages(song)}</div><p class="note">Use the oversized ↑ ↓ buttons to step through the sheet. On a phone, <b>Columns</b> stacks the sheet left and right for larger Sinhala text; <b>Page</b> preserves its original layout.</p></div></div>
-<div class="reader-tools"><button class="btn big-btn" onclick="backToSession()">≡ Song list</button><button class="btn big-btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'☐ Mark played'}</button>${next?`<button class="btn btn-primary big-btn next-primary" onclick="nextSong()">Next song →<span class="next-preview">${textLink(next)} (${esc(next.key)})</span></button>`:`<button class="btn btn-gold big-btn next-primary" onclick="finishSession()">★ Finish session <span class="next-preview">Mark final song complete</span></button>`}</div>`}
-function renderPages(song){return song.sheet.map((pg,pi)=>{if(layout==='columns'&&!pg.singleColumn)return `<div class="page-note">SOURCE PAGE ${pg.page+1} · LEFT COLUMN</div><div class="column-pair"><div>${surface(pg,'left',pi)}</div><div><div class="page-note">SOURCE PAGE ${pg.page+1} · RIGHT COLUMN</div>${surface(pg,'right',pi)}</div></div>`;return `<div class="page-note">SOURCE PAGE ${pg.page+1}</div>${surface(pg,'full',pi)}`}).join('')}
-function surface(pg,part,pi){
- const x0=part==='left'?0:part==='right'?pg.split-17:0;
- const width=part==='left'?pg.split+17:part==='right'?pg.w-(pg.split-17):pg.w;
- const height=pg.bottom-pg.top;
- const imageName=part==='full'?pg.compact:pg[part];
- const source=shift?blankChordAsset(imageName):imageName;
- let overlays='';
- if(shift){pg.chords.forEach((t,ti)=>{
-  if(t.x<x0-2||t.x>x0+width-2||t.y<pg.top||t.y>pg.bottom)return;
-  const orig=originalChord(pg.page,t);
-  if(!orig)return;
-  const unknown=orig==='?';const transposed=unknown?'?':transposeChord(orig,shift);const out=t.optional?'('+transposed+')':transposed;
-  const x=Math.max(0,(t.x-x0)/width*100),y=Math.max(0,(t.y-pg.top)/height*100);
-  const font=Math.max(.9,Math.min(2.65,(t.h+2)/width*100));
-  const label=unknown?'Unrecognized chord — tap to enter the original':`${orig} becomes ${out}. Tap to correct original.`;
-  overlays+=`<button type="button" class="chord-overlay ${unknown?'unread':''}" style="left:${x.toFixed(3)}%;top:${y.toFixed(3)}%;font-size:${font.toFixed(3)}cqw" onclick="editChord(${pi},${ti})" aria-label="${esc(label)}" title="${esc(label)}">${esc(out)}</button>`;
- })}
- const anchors=pg.sections.map((q,j)=>{
-  if(part==='left'&&q.x>pg.split+7)return '';
-  if(part==='right'&&q.x<pg.split-7)return '';
-  return `<span class="section-anchor" id="jump-${pi}-${j}" style="top:${Math.max(0,(q.y-pg.top)/height*100).toFixed(3)}%;left:${Math.max(0,(q.x-x0)/width*100).toFixed(3)}%"></span>`;
- }).join('');
- return `<div class="sheet-surface"><img draggable="false" src="${img(source)}" alt="${shift?'Chord-free source sheet with transposed green overlays':'Original source notation'} — page ${pg.page+1}" loading="${pi?'lazy':'eager'}">${overlays}${anchors}</div>`;
+function songSections(song){return song.sheet.flatMap((pg,pi)=>(pg.sectionViews||[]).map(q=>({...q,pi,sourcePage:pg.page})));}
+function renderReader(){
+ const s=sessions[sid],song=s.songs[songIndex],next=s.songs[songIndex+1],done=saved(sid,songIndex),val=transposeKey(song.key,shift),sections=songSections(song);
+ currentSection=Math.max(0,Math.min(currentSection,sections.length-1));
+ const active=sections[currentSection],original=shift===0,prev=sections[currentSection-1],following=sections[currentSection+1];
+ const sectionButtons=sections.map((q,i)=>`<button type="button" class="section-chip ${i===currentSection?'active':''}" aria-current="${i===currentSection?'step':'false'}" onclick="changeSection(${i})"><span class="section-number">${String(i+1).padStart(2,'0')}</span><span>${esc(q.title)}</span></button>`).join('');
+ return `<div class="crumb"><button class="back" onclick="backToSession()">← ${esc(s.name)}</button><span class="muted">Song ${songIndex+1} of ${s.songs.length}</span></div>
+ <div class="reader-header"><div class="reader-head-top"><div><div class="eyebrow">${s.nonstop?'♪ Nonstop sequence':'♪ Song notation'} · ${esc(s.name)}</div><h1 class="reader-title">${esc(song.title)}</h1><div class="muted">Original key: ${esc(song.key)}${song.indexKey&&song.indexKey!==song.key?` · Index ${esc(song.indexKey)}`:""} · ${sections.length} section${sections.length!==1?'s':''}</div></div><div class="key-chip" id="keyChip">KEY ${esc(val)}</div></div>
+ <div class="reader-head-bottom"><div class="transpose"><button onclick="changeTranspose(-1)" aria-label="Transpose one semitone down">−</button><strong id="semitoneLabel">${shift>0?'+':''}${shift} semitones</strong><button onclick="changeTranspose(1)" aria-label="Transpose one semitone up">+</button><button class="reset" onclick="changeTranspose(-shift)">RESET</button></div>
+ <button class="btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'✓ Mark played'}</button></div></div>
+ ${!original?`<p class="note chord-help" style="margin-bottom:13px"><b>Transpose mode:</b> printed chords are hidden and replacements appear in <span class="legend-green">green</span>. Tap a chord to correct it. <b>?</b> means a chord needs identification (${countUnverified(song)} across this song). ${song.sheet.every(p=>p.verifiedChordMap)?'This chart has reviewed chord positions.':''} Verify any transposition before performing; RESET shows the original sheet.</p>`:''}
+ <div class="section-status" id="sectionStatus"><div><div class="section-meta">NOW PLAYING · SECTION ${currentSection+1} OF ${sections.length}</div><h2>${esc(active.title)}</h2><div class="section-page-label">Source PDF page ${active.sourcePage+1} · ${esc(song.title)}</div></div><button type="button" class="btn btn-ghost" onclick="jumpTop()">↑ Top</button></div>
+ <div class="section-progress-track"><div style="width:${(currentSection+1)/sections.length*100}%"></div></div>
+ <div class="performance section-performance" id="section-stage"><aside class="section-panel"><div class="section-label">CHOOSE A SECTION</div>${sectionButtons}</aside>
+ <div class="sheet-viewport"><div id="sectionSheet" class="section-sheet">${renderSectionSurface(song,active)}</div>
+ <div class="section-movers"><button type="button" class="section-move previous" ${prev?'':'disabled'} onclick="changeSection(${currentSection-1})"><span class="move-arrow">↑</span><span>PREVIOUS SECTION<strong>${prev?esc(prev.title):'Beginning of song'}</strong></span></button><button type="button" class="section-move next" ${following?'':'disabled'} onclick="changeSection(${currentSection+1})"><span>NEXT SECTION<strong>${following?esc(following.title):'Last section'}</strong></span><span class="move-arrow">↓</span></button></div>
+ <p class="note">Read one complete section at a time. Choose a section above or use the oversized ↑ ↓ buttons. Long sections scroll normally; the arrows move to the previous or next section when you reach an end. The original sheet is available with Reset.</p></div></div>
+ <div class="reader-tools"><button class="btn big-btn" onclick="backToSession()">≡ Song list</button><button class="btn big-btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'☐ Mark played'}</button>${next?`<button class="btn btn-primary big-btn next-primary" onclick="nextSong()">Next song →<span class="next-preview">${textLink(next)} (${esc(next.key)})</span></button>`:`<button class="btn btn-gold big-btn next-primary" onclick="finishSession()">★ Finish session <span class="next-preview">Mark final song complete</span></button>`}</div>`;
 }
-function changeLayout(value){layout=value;const current=window.scrollY;render(false);window.scrollTo({top:current,behavior:'instant'})}
+function renderSectionSurface(song,section){
+ const pg=song.sheet[section.pi],source=shift?blankChordAsset(section.image):section.image;
+ let overlays='';
+ if(shift)pg.chords.forEach((t,ti)=>{
+  if(t.x<section.x-2||t.x>=section.x+section.w||t.y<section.y||t.y>=section.y+section.h)return;
+  const orig=originalChord(pg.page,t);if(!orig)return;
+  const unknown=orig==='?',tr=unknown?'?':transposeChord(orig,shift),out=t.optional?'('+tr+')':tr;
+  const x=(t.x-section.x)/section.w*100,y=(t.y-section.y)/section.h*100;
+  const font=Math.max(.9,Math.min(2.7,(t.h+2)/section.w*100));
+  const label=unknown?'Unrecognized chord: tap to enter original':`${orig} becomes ${out}. Tap to correct original chord.`;
+  overlays+=`<button type="button" class="chord-overlay ${unknown?'unread':''}" style="left:${x.toFixed(3)}%;top:${y.toFixed(3)}%;font-size:${font.toFixed(3)}cqw" onclick="editChord(${section.pi},${ti})" title="${esc(label)}" aria-label="${esc(label)}">${esc(out)}</button>`;
+ });
+ return `<div class="sheet-surface section-surface"><img draggable="false" src="${img(source)}" alt="${esc(section.title)} — ${shift?'transposed chords in green':'original chord notation'}" loading="eager">${overlays}</div>`;
+}
+function changeSection(index){
+ const entries=songSections(sessions[sid].songs[songIndex]);
+ if(index<0||index>=entries.length)return;
+ currentSection=index;render(false);
+ const target=$('sectionStatus');if(target)target.scrollIntoView({block:'start',behavior:'instant'});
+}
+function scrollOrSection(direction){
+ const sheet=$('sectionSheet');if(!sheet)return;
+ const rect=sheet.getBoundingClientRect(),vh=window.innerHeight;
+ if(direction>0){
+  if(rect.bottom>vh-30){window.scrollBy({top:Math.min(Math.max(240,vh*.72),Math.max(0,rect.bottom-vh+100)),behavior:'smooth'});return;}
+  changeSection(currentSection+1);
+ }else{
+  if(rect.top<120){window.scrollBy({top:-Math.max(200,vh*.68),behavior:'smooth'});return;}
+  changeSection(currentSection-1);
+ }
+}
+function jumpTop(){const el=$('sectionStatus');el?.scrollIntoView({block:'start',behavior:'smooth'});}
 function changeTranspose(delta){shift=Math.max(-24,Math.min(24,shift+delta));render(false)}
-function jumpTop(){const el=$('app');el.scrollIntoView({block:'start',behavior:'smooth'})}
-function jumpSection(pi,j){let el=$(`jump-${pi}-${j}`);if(!el){const s=sessions[sid].songs[songIndex].sheet[pi].sections[j];el=document.querySelector(`[id^="jump-${pi}-"]`)||$('sheetPages');}el?.scrollIntoView({behavior:'smooth',block:'start'})}
 function nextSong(){completed[`${sid}:${songIndex}`]=true;persist();const last=sessions[sid].songs.length;if(songIndex<last-1)openSong(songIndex+1);else backToSession()}
 function finishSession(){completed[`${sid}:${songIndex}`]=true;persist();backToSession()}
 function openPlayed(){const s=sessions[sid];$('playedTitle').textContent=`Played Songs · ${s.name}`;const done=s.songs.map((so,i)=>({...so,i})).filter(x=>saved(sid,x.i));$('playedItems').innerHTML=done.length?done.map(x=>`<div class="played-item"><div><b>${x.i+1}. ${esc(x.title)}</b><div class="muted">Key ${esc(x.key)}</div></div><button onclick="unplay(${x.i})">Undo</button></div>`).join(''):'<p class="muted">No songs completed yet. Mark a song as played to track session health.</p>';$('playedDialog').showModal()}
 function unplay(i){completed[`${sid}:${i}`]=false;persist();render(false);openPlayed()}
-function updateRoute(){const h=decodeURIComponent(location.hash.slice(1));if(h==='midi'){selectTab('midi');return;}selectTab('sessions');const m=/^sessions\/(\d+)(?:\/(\d+))?$/.exec(h);if(m&&sessions[Number(m[1])]){sid=Number(m[1]);const n=Number(m[2]);if(m[2]!==undefined&&sessions[sid].songs[n]){view='reader';songIndex=n}else view='session'}else view='overview';shift=0;render(true)}
-$('tabSessions').addEventListener('click',()=>{if(location.hash==='#midi'){location.hash='sessions'}else selectTab('sessions')});$('tabMidi').addEventListener('click',()=>{if(location.hash!=='#midi')location.hash='midi';else selectTab('midi')});$('scrollDown').onclick=()=>window.scrollBy({top:Math.max(250,window.innerHeight*.74),behavior:'smooth'});$('scrollUp').onclick=()=>window.scrollBy({top:-Math.max(250,window.innerHeight*.74),behavior:'smooth'});$('closePlayed').onclick=()=>$('playedDialog').close();$('playedDialog').addEventListener('click',e=>{if(e.target===$('playedDialog'))$('playedDialog').close()});window.addEventListener('hashchange',updateRoute);updateRoute();
+function updateRoute(){const h=decodeURIComponent(location.hash.slice(1));if(h==='midi'){selectTab('midi');return;}selectTab('sessions');const m=/^sessions\/(\d+)(?:\/(\d+))?$/.exec(h);if(m&&sessions[Number(m[1])]){sid=Number(m[1]);const n=Number(m[2]);if(m[2]!==undefined&&sessions[sid].songs[n]){view='reader';songIndex=n}else view='session'}else view='overview';shift=0;currentSection=0;render(true)}
+$('tabSessions').addEventListener('click',()=>{if(location.hash==='#midi'){location.hash='sessions'}else selectTab('sessions')});$('tabMidi').addEventListener('click',()=>{if(location.hash!=='#midi')location.hash='midi';else selectTab('midi')});$('scrollDown').onclick=()=>scrollOrSection(1);$('scrollUp').onclick=()=>scrollOrSection(-1);$('closePlayed').onclick=()=>$('playedDialog').close();$('playedDialog').addEventListener('click',e=>{if(e.target===$('playedDialog'))$('playedDialog').close()});window.addEventListener('hashchange',updateRoute);updateRoute();
 </script>
 </body></html>

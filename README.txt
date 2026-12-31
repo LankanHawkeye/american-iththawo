@@ -1,25 +1,31 @@
-AMERICAN ITHTHAWO — VERSION 14
-Perfect (Ed Sheeran): reviewed black-chord transposition
+AMERICAN ITHTHAWO DASHBOARD — VERSION 16
+=======================================
 
-HOW TO DEPLOY ON GITHUB PAGES
-Upload index.html, catalog.js, piano.html, README.txt, and all files in assets/ to the repository root. Maintain the assets/ directory as-is. Enable GitHub Pages from main / (root) if not already configured.
+GITHUB PAGES DEPLOYMENT
+1. Extract the full ZIP.
+2. Upload index.html, catalog.js, piano.html, README.txt, and the entire assets/ folder
+   to the ROOT of your existing GitHub repository. Keep subfolders and filenames intact.
+3. GitHub repository > Settings > Pages > Deploy from branch > main > /(root).
+4. Open your GitHub Pages website. Hard refresh on mobile if the old version is cached.
 
-UPDATING FROM VERSION 13
-Use the separate V13-to-V14 update-only ZIP. Replace index.html and catalog.js and the twelve sheet_5_12_* and sheet_5_13_* image assets. piano.html and all other song assets are unchanged.
+WHAT'S NEW IN V16
+- Sessions opens by default; MIDI Piano is still in its own tab.
+- The fixed Page / Columns selector is replaced with ONE SECTION AT A TIME.
+- Intro, Inter/Interlude, Chorus, Verse 1/2/3, Adlib and other section labels
+  are based on the section headings identified in the uploaded sheets.
+- Oversized Previous/Next Section buttons, plus the floating UP/DOWN arrows.
+- Long sections scroll normally; arrow buttons switch sections at the edge.
+- 201 section views are cropped from the original song-sheet images.
+- All 7 session collections and 47 songs, including Request List and Perfect,
+  remain included.
+- Transposition and green chord overlays are preserved for each section.
+- Nonstop navigation, marking played and session health tracking are retained.
 
-WHAT CHANGED
-- Hand-checked the printed black-on-gray chord labels in both pages of Perfect from the original uploaded Session 1 PDF (pages 13–14).
-- 41 chords on the first notation page and 39 chords on the second; source key G major.
-- Fixed the prior recognition that mistook black lyrics for hundreds of unknown chord markers.
-- Built chord-free images for Perfect only. When transposing, only green replacement chords are shown, including slash bass chord D/F# and the optional (G).
-- Recovered the last chord progression on the first notation page, which was cut off previously.
-- Preserved all session cards, existing local played progress, and the separate MIDI Piano tab.
-- Migrated prior chord corrections for other songs to the V14 storage key, omitting obsolete Perfect corrections derived from the faulty recognition pass. V14 corrections are still private to the current browser.
-
-TRANSPOSE EXAMPLES
-Original G major: G, Em, C, D, D/F#.
-+1 semitone (Ab major): Ab, Fm, Db, Eb, Eb/G.
-+2 semitones (A major): A, F#m, D, E, E/G#.
-
-LIMITATIONS
-The revised Perfect chord positions were individually checked against the uploaded PDF and displayed successfully in generated image previews. Browser JavaScript parsed and the chord-transposition examples passed automated tests. Interactive playback and page rendering on a physical phone have not been tested. Other sessions still use the earlier image-recognition layer and may contain uncertain chords. Verify all transpositions before live performance.
+NOTES
+- The original PDF source is not modified. This site stores optimized WEBP copies.
+- One sheet has no recognized heading; its single "Full notation" section remains complete.
+- OCR/recognition of chord symbols in scanned Sinhala sheets may be imperfect.
+  Please verify any transposed chords against the original sheets before performing.
+- Played progress and chord corrections are local to the specific browser/device,
+  not shared among band members; no live Firebase session synchronization is configured.
+- No personal information is needed to browse the songbook.
