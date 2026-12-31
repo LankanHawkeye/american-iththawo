@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#100624"><meta name="description" content="American Iththawo band songbook — Sinhala lyrics, chords, session setlists, transposition and MIDI piano.">
-<title>American Iththawo · Live Band Dashboard V16</title>
+<title>American Iththawo · Cast to TV · V21</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
 :root{color-scheme:dark;--bg:#0a061d;--panel:#17102e;--panel2:#221237;--line:#77418a;--ink:#fff7ff;--dim:#c1accf;--cyan:#11eaff;--pink:#ff30bd;--gold:#ffcf52;--green:#83ffbd;--safe-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 4%,#42136955,transparent 48%),linear-gradient(#08051a,#100922 38%,#08061b);color:var(--ink);font:15px Outfit,system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(#a681ee35 .85px,transparent .85px);background-size:29px 29px;pointer-events:none;z-index:-1}button,input,select{font:inherit}button{cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}button:disabled{opacity:.4;cursor:default}.hidden{display:none!important}
-.hero{background:linear-gradient(to bottom,#09061b03 60%,#09061bfd 100%),url(assets/banner.webp) center/cover no-repeat;height:clamp(138px,25vw,310px);position:relative;border-bottom:2px solid #ff3bbe77;box-shadow:0 8px 55px #ce1eaa22}.hero-caption{position:absolute;bottom:11px;left:clamp(15px,3vw,48px);background:#09031aca;backdrop-filter:blur(10px);padding:8px 15px;border:1px solid #d83ecc66;border-radius:13px;font-size:clamp(10px,1.1vw,14px);font-weight:800;letter-spacing:.16em;color:#9ff9ff;text-transform:uppercase}
+.hero{background:linear-gradient(to bottom,#09061b03 60%,#09061bfd 100%),url(assets/shared/banner.webp) center/cover no-repeat;height:clamp(138px,25vw,310px);position:relative;border-bottom:2px solid #ff3bbe77;box-shadow:0 8px 55px #ce1eaa22}.hero-caption{position:absolute;bottom:11px;left:clamp(15px,3vw,48px);background:#09031aca;backdrop-filter:blur(10px);padding:8px 15px;border:1px solid #d83ecc66;border-radius:13px;font-size:clamp(10px,1.1vw,14px);font-weight:800;letter-spacing:.16em;color:#9ff9ff;text-transform:uppercase}
 nav.nav{position:sticky;top:0;z-index:60;display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px clamp(12px,3vw,40px);border-bottom:1px solid #7a367f9e;background:#0c061fe8;backdrop-filter:blur(18px)}.brand{min-width:0;font-weight:900;line-height:1.13;font-size:clamp(12px,1.5vw,18px);letter-spacing:.015em}.brand span{display:block;color:var(--cyan);font-size:10px;letter-spacing:.2em;margin-top:3px}.tabs{display:flex;gap:8px;flex-shrink:0}.tab{border:1px solid #754886;background:#201538;color:#e9dcf6;border-radius:12px;min-height:48px;padding:0 clamp(11px,2vw,25px);font-weight:800;font-size:clamp(12px,1.4vw,15px)}.tab.active{border-color:#00deef;color:#061327;background:linear-gradient(110deg,#14eafa,#8af8fa);box-shadow:0 0 17px #0dc9f466}
 .wrap{max-width:1360px;margin:auto;padding:clamp(15px,3vw,36px)}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.19em;text-transform:uppercase}.heading{font-size:clamp(26px,4vw,44px);font-weight:900;line-height:1.08;margin:9px 0 7px}.muted{color:var(--dim)}.subtitle{color:var(--dim);line-height:1.6;margin:0 0 24px}.back{border:1px solid #83619b;background:#201438;color:#fff;border-radius:11px;padding:11px 17px;min-height:47px;font-weight:800}.back:hover,.btn:hover,.section-chip:hover{border-color:var(--cyan)}.crumb{margin-bottom:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.crumb .muted{font-size:13px}
 .session-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.session-tile{border:1px solid #8651a7;border-radius:24px;background:linear-gradient(145deg,#241038e8,#15122de8);box-shadow:0 10px 45px #02020caa,inset 0 1px #ffffff13;color:#fff;text-align:left;padding:clamp(19px,3.1vw,34px);min-height:207px;position:relative;overflow:hidden;transition:transform .18s,border-color .18s}.session-tile:hover{transform:translateY(-3px);border-color:var(--cyan)}.session-tile:before{content:'';position:absolute;right:-65px;top:-90px;width:220px;height:220px;border-radius:50%;background:radial-gradient(#f828ab5f,transparent 70%)}.session-tile:nth-child(even):before{background:radial-gradient(#10c5ff5e,transparent 70%)}.session-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.session-no{font-size:12px;letter-spacing:.18em;font-weight:800;color:var(--cyan)}.pill{font-weight:850;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #e84ab08c;color:#ffc2f0;background:#4c144599;padding:7px 9px;border-radius:99px}.tile-title{font-size:clamp(19px,2.6vw,28px);font-weight:900;line-height:1.16;max-width:83%;margin:20px 0}.meter{height:13px;background:#070f2d;border-radius:30px;border:1px solid #715a91;overflow:hidden;box-shadow:inset 0 1px 6px #000}.meter>div{height:100%;width:0;background:linear-gradient(90deg,#f52da4,#c84ee9,#02f0ed);box-shadow:0 0 14px #20f2ec;border-radius:30px;transition:width .35s}.meter-row{display:flex;justify-content:space-between;gap:14px;color:#d4cae3;font-weight:700;font-size:13px;margin-top:9px}.session-tile.featured{grid-column:1/-1;min-height:170px}
@@ -62,15 +62,94 @@ dialog{background:linear-gradient(140deg,#23133c,#120b29);color:#fff;border:1px 
  .section-performance .sheet-viewport{padding:0}
 }
 
+
+/* V17 · Whole Sheet default; optional Split View; continuous nonstop reading */
+.view-mode-switch{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border:1px solid #875b9d;border-radius:14px;padding:5px;background:#100923}
+.view-mode-switch .view-mode{min-height:52px;border:1px solid #76518a;background:#2b1b42;color:#f4e7ff;font-weight:900;border-radius:10px;padding:10px 18px;letter-spacing:.01em}
+.view-mode-switch .view-mode.active{background:linear-gradient(110deg,#17ecfa,#83fff0);color:#092039;border-color:#64f5f7;box-shadow:0 0 19px #1cecff44}
+.reading-note{border:1px solid #4e7397;background:#0f2038;color:#ccecf9;border-radius:12px;padding:12px 15px;margin:10px 0 16px;font-size:13px;line-height:1.55}
+.whole-reader{scroll-margin-top:80px;width:100%;min-width:0}
+.whole-sheet-wrap{max-width:1100px;margin:0 auto}
+.whole-page{margin-bottom:13px;min-width:0}
+.whole-page .sheet-surface{width:100%;margin:0;box-shadow:0 8px 33px #0009}
+.whole-page .page-note{margin:9px 0 5px}
+.whole-song{scroll-margin-top:90px;margin-bottom:28px}
+.whole-song-header{position:relative;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:linear-gradient(108deg,#27153f,#152339);border:1px solid #8b5bb0;border-left:6px solid #13e6f8;border-radius:15px;padding:13px 15px;margin:18px 0 11px}
+.whole-song-header h2{font-size:clamp(20px,3vw,29px);margin:5px 0;line-height:1.2}
+.whole-song-order{font-size:12px;font-weight:950;letter-spacing:.11em;color:#8cf7ff}
+.whole-song-key{color:#ffdb7a;font-weight:950;font-size:15px;margin-top:3px}
+.whole-song-tools{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.whole-song-tools .btn{min-height:45px}
+.whole-song:last-child{margin-bottom:0}
+.whole-reader .sheet-viewport{overflow:visible;padding:0}
+.whole-reader .full-surface{margin-bottom:0}
+.nonstop-trackbar{position:sticky;top:68px;z-index:43;background:#100827ee;border:1px solid #6ca4c0;backdrop-filter:blur(13px);border-radius:12px;padding:10px 14px;margin:0 0 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;box-shadow:0 9px 25px #0505128a}
+.nonstop-trackbar .indicator{font-weight:950;color:#99f6ff;font-size:12px;letter-spacing:.09em}
+.nonstop-trackbar .current-title{font-weight:800;line-height:1.2}
+.nonstop-trackbar .current-key{font-weight:900;color:#ffda70}
+.whole-nav-prompt{text-align:center;margin:19px auto;font-size:13px;line-height:1.7;color:#c7b6dc}
+.whole-note-bottom{border:1px solid #6a488b;border-radius:13px;background:#1a1031;padding:16px;margin-top:20px;color:#e9d9f7}
+.split-view .section-panel{top:90px}
+.float-nav button span{font-size:9px;text-align:center}
+#wholeSheet .chord-overlay{font-size:1.4cqw}
+@media (max-width:850px){.nonstop-trackbar{top:65px}.view-mode-switch{width:100%}.view-mode-switch .view-mode{flex:1}.whole-song-header{padding:12px}.whole-song-header h2{font-size:20px}}
+@media (max-width:600px){.reader-head-bottom .view-mode-switch{order:-1}.view-mode-switch .view-mode{min-height:56px}.whole-song-header{padding:12px 10px;margin:13px 0 8px}.whole-song-header h2{font-size:19px}.whole-song-tools .btn{font-size:12px}.nonstop-trackbar{margin-left:-2px;margin-right:-2px;font-size:12px;top:62px}.whole-sheet-wrap{max-width:100%}.whole-reader .sheet-viewport{overflow:visible}}
+
+
+/* V21 — focused TV performance view. Keeps the original phone/desktop songbook untouched. */
+body.cast-active{overflow:hidden;overscroll-behavior:none}
+body.cast-active .float-nav{display:none!important}
+.cast-screen{position:fixed;inset:0;z-index:1000;display:flex;flex-direction:column;background:#070b17;color:#fff;overflow:hidden;isolation:isolate}
+.cast-screen button{touch-action:manipulation}
+.cast-top{flex:none;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px clamp(12px,2.2vw,28px);border-bottom:2px solid #24435c;background:#0b1222}
+.cast-top-text{min-width:0;flex:1}
+.cast-overline{font-size:clamp(10px,1.05vw,13px);letter-spacing:.13em;color:#80f3ed;font-weight:900}
+.cast-title{margin:3px 0 0;font-weight:900;font-size:clamp(17px,2vw,29px);line-height:1.14;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cast-top-actions{display:flex;align-items:center;gap:8px;flex:none}
+.cast-key{border:1px solid #ffd569;background:#252039;color:#ffde83;font-size:clamp(13px,1.5vw,22px);font-weight:900;border-radius:10px;padding:10px 14px;white-space:nowrap}
+.cast-utility{border:1px solid #52637e;background:#18253b;color:#f8f5ff;border-radius:11px;padding:10px 14px;min-height:46px;font-weight:900;font-size:clamp(12px,1vw,15px)}
+.cast-exit{border-color:#fa6bc1;color:#fff;background:#69254f}
+.cast-section-row{flex:none;display:flex;min-width:0;background:#11172a;border-bottom:1px solid #283d59}
+.cast-pickers{min-width:0;flex:1;display:flex;gap:9px;align-items:center;overflow-x:auto;overscroll-behavior-x:contain;padding:10px clamp(10px,2vw,25px);background:#11172a;scrollbar-color:#5a6989 transparent;min-height:74px}
+.cast-next-song{flex:0 0 auto;width:min(278px,27vw);min-height:57px;margin:7px 10px 7px 0;border:2px solid #ffd67c;background:linear-gradient(105deg,#f7cd65,#ffad64);color:#35122f;border-radius:11px;padding:7px 12px;font-size:clamp(12px,1.05vw,17px);font-weight:950;text-align:left}
+.cast-next-song strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:clamp(11px,1vw,15px)}
+.cast-picker{font-size:clamp(13px,1.15vw,18px);font-weight:900;flex:0 0 auto;border-radius:12px;min-height:55px;padding:9px clamp(15px,1.8vw,23px);background:#24273e;color:#fff;border:2px solid #56617b;white-space:nowrap}
+.cast-picker.active{background:linear-gradient(120deg,#21eafa,#9bfef0);border-color:#b4ffff;color:#082139;box-shadow:0 0 18px #18ebea44}
+.cast-picker .cast-count{opacity:.7;font-size:11px;margin-right:7px}
+.cast-middle{min-height:0;flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(78px,clamp(82px,8.5vw,122px));background:radial-gradient(ellipse at 50% 0%,#1c2641,#080d1a 80%)}
+.cast-scroll{min-width:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:contain;scrollbar-color:#8da8b9 #111b2b;scrollbar-width:auto;padding:14px clamp(10px,2.5vw,35px) 26px;display:flex;align-items:flex-start;justify-content:center}
+.cast-sheet-holder{width:min(100%,1120px);margin:0 auto;min-width:0}
+.cast-sheet-holder .sheet-surface{width:100%;border:1px solid #cbd0d8;border-radius:3px;margin:0 auto;box-shadow:0 9px 36px #0008}
+.cast-section-heading{color:#f0f8ff;text-align:left;margin:0 0 8px;display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:clamp(13px,1.4vw,20px);font-weight:900}
+.cast-page-name{font-weight:600;color:#9bafca;font-size:clamp(11px,.9vw,14px)}
+.cast-scroll-side{display:flex;flex-direction:column;gap:12px;padding:12px;align-items:stretch;justify-content:center;border-left:1px solid #354861;background:#0f192b}
+.cast-scroll-side button{width:100%;min-height:clamp(88px,20vh,180px);border-radius:16px;border:2px solid #75c3de;background:#162e46;color:#bdf9ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-weight:900;font-size:clamp(38px,5vw,66px)}
+.cast-scroll-side button:last-child{background:#551744;color:#ffd1f2;border-color:#ff7ed1}
+.cast-scroll-side button span{font-size:clamp(10px,1vw,14px);letter-spacing:.05em}
+.cast-footer{flex:none;display:grid;grid-template-columns:minmax(150px,1fr) auto minmax(150px,1fr);gap:10px;align-items:stretch;padding:10px clamp(10px,2vw,25px) max(10px,env(safe-area-inset-bottom,0px));border-top:2px solid #384560;background:#0d1426}
+.cast-step{min-height:74px;max-height:112px;border-radius:13px;border:2px solid #72d3df;background:#153144;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 16px;gap:10px;font-weight:900;text-align:left;font-size:clamp(12px,1vw,16px)}
+.cast-step.next{border-color:#ff7cd5;background:linear-gradient(110deg,#63234e,#a72182)}
+.cast-step[disabled]{opacity:.32}
+.cast-step strong{display:block;margin-top:4px;font-size:clamp(14px,1.5vw,24px);line-height:1.1;letter-spacing:0;overflow:hidden;text-overflow:ellipsis;max-height:2.3em}
+.cast-step-arrow{font-size:clamp(22px,3vw,40px);line-height:1}
+.cast-center{align-self:center;justify-self:center;min-width:138px;display:flex;flex-direction:column;gap:5px;text-align:center;align-items:center;font-size:clamp(12px,1vw,15px);font-weight:900;color:#c9d7ee}
+.cast-center b{color:#7ff9f0;font-size:clamp(12px,1.2vw,18px)}
+.cast-transpose{display:flex;gap:5px;align-items:center;margin:0 0 0 5px}
+.cast-transpose button{border:1px solid #66738d;border-radius:8px;background:#1f2d43;color:#fff;padding:3px 11px;font-weight:900;font-size:17px;min-height:38px}
+.cast-transpose small{font-size:11px;color:#a4eac7}
+.cast-empty{padding:60px 15px;font-size:24px}
+@media(max-width:700px){.cast-top{padding:8px 9px;gap:5px}.cast-top-actions{gap:5px}.cast-utility{padding:8px;font-size:11px;min-height:42px}.cast-utility.cast-full{display:none}.cast-key{font-size:12px;padding:10px 6px}.cast-title{font-size:17px}.cast-overline{font-size:9px}.cast-pickers{min-height:62px;padding:6px 8px;gap:6px}.cast-next-song{width:clamp(115px,33vw,190px);min-height:47px;padding:5px 8px;margin:5px;font-size:12px}.cast-next-song strong{font-size:11px}.cast-picker{min-height:48px;padding:7px 12px;font-size:13px}.cast-middle{grid-template-columns:minmax(0,1fr) 65px}.cast-scroll{padding:8px 5px 16px}.cast-section-heading{font-size:13px}.cast-page-name{font-size:10px}.cast-scroll-side{gap:8px;padding:6px}.cast-scroll-side button{min-height:84px;font-size:31px;border-radius:11px}.cast-scroll-side button span{font-size:8px}.cast-footer{padding:7px 5px max(7px,env(safe-area-inset-bottom,0px));gap:5px;grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr)}.cast-step{min-height:65px;gap:3px;padding:6px;font-size:9px}.cast-step strong{font-size:12px}.cast-step-arrow{font-size:17px}.cast-center{min-width:0;font-size:10px}.cast-center b{font-size:12px}.cast-transpose{display:none}}
+@media(max-height:570px){.cast-top{padding-top:5px;padding-bottom:5px}.cast-overline{display:none}.cast-title{font-size:18px}.cast-pickers{min-height:0;padding:5px 9px}.cast-picker{min-height:38px;padding:5px 12px}.cast-scroll{padding-top:6px}.cast-footer{padding-top:5px;padding-bottom:5px}.cast-step{min-height:56px}.cast-scroll-side button{min-height:60px}}
+
 </style></head>
 <body>
 <div class="hero"><div class="hero-caption">✦ BAND SESSIONS · LYRICS · CHORDS · MIDI PIANO</div></div>
 <nav class="nav"><div class="brand">AMERICAN ITHTHAWO<span>LIVE MUSIC DASHBOARD</span></div><div class="tabs"><button id="tabSessions" class="tab active" type="button">♫ Sessions</button><button id="tabMidi" class="tab" type="button">🎹 MIDI Piano</button></div></nav>
 <main id="sessionsPane"><div class="wrap" id="app"></div></main>
 <main id="midiPane" class="hidden"><div class="midi-container"><iframe id="midiFrame" class="midi-frame" title="Original American Iththawo MIDI Piano Studio" allow="autoplay"></iframe></div></main>
-<div id="scrollNav" class="float-nav hidden"><button type="button" aria-label="Scroll up or previous section" title="Scroll up / previous section" id="scrollUp">↑<span>UP / PREV</span></button><button type="button" aria-label="Scroll down or next section" title="Scroll down / next section" class="down" id="scrollDown">↓<span>DOWN / NEXT</span></button></div>
+<div id="scrollNav" class="float-nav hidden"><button type="button" aria-label="Scroll up or previous section" title="Scroll up through the music" id="scrollUp">↑<span>SCROLL UP</span></button><button type="button" aria-label="Scroll down or next section" title="Scroll down through the music" class="down" id="scrollDown">↓<span>SCROLL DOWN</span></button></div>
 <dialog id="playedDialog"><h2 id="playedTitle">Played songs</h2><div id="playedItems" class="played-list"></div><button class="btn btn-cyan" id="closePlayed">Close</button></dialog>
-<footer class="footer" id="foot">AMERICAN ITHTHAWO · V16 · Setlist progress is saved privately on this device · Original sheet images from uploaded PDFs</footer>
+<footer class="footer" id="foot">AMERICAN ITHTHAWO · V21 · Setlist progress is saved privately on this device · Original sheet images from uploaded PDFs</footer>
 <script src="catalog.js"></script>
 <script>
 'use strict';
@@ -97,11 +176,12 @@ try {
 
 // The reviewed Perfect black-chord positions replace V13's incorrect lyric-marker positions.
 for(const k of Object.keys(chordFixes))if(k.startsWith('5:11:12:')||k.startsWith('5:11:13:'))delete chordFixes[k];
-function chordId(page,t){return `${sid}:${songIndex}:${page}:${t.x}:${t.y}`;}
-function originalChord(page,t){let key=chordId(page,t);return Object.prototype.hasOwnProperty.call(chordFixes,key)?chordFixes[key]:t.t;}
-function editChord(pi,idx){const pg=sessions[sid].songs[songIndex].sheet[pi],t=pg.chords[idx];if(!t)return;const orig=originalChord(pg.page,t);const answer=window.prompt('Original chord from the source sheet (for example: A, F#m, Bb, G/B). Enter the original chord, NOT the transposed chord. Use a dash (-) to hide this marker.',orig==='?'?'':orig);if(answer===null)return;const next=answer.trim().replace(/\s+/g,'');if(next!=='-'&&next!==''&&!/^[A-G](?:#|b)?[a-zA-Z0-9+°()#b]*(?:\/[A-G](?:#|b)?[a-zA-Z0-9+°()]*)?(?:[-|][A-G](?:#|b)?[a-zA-Z0-9+°()]*)*$/.test(next)){window.alert('Please enter a valid chord such as A, F#m, Bb, G/B, D7, or a dash (-) to hide the marker.');return;}chordFixes[chordId(pg.page,t)]=(next===''||next==='-')?'':next;try{localStorage.setItem(chordFixKey,JSON.stringify(chordFixes))}catch(e){}render(false);}
+function chordId(page,t,atSongIndex=songIndex){return `${sid}:${atSongIndex}:${page}:${t.x}:${t.y}`;}
+function originalChord(page,t,atSongIndex=songIndex){let key=chordId(page,t,atSongIndex);return Object.prototype.hasOwnProperty.call(chordFixes,key)?chordFixes[key]:t.t;}
+function editChord(pi,idx,atSongIndex=songIndex){const pg=sessions[sid].songs[atSongIndex].sheet[pi],t=pg.chords[idx];if(!t)return;const orig=originalChord(pg.page,t,atSongIndex);const answer=window.prompt('Original chord from the source sheet (for example: A, F#m, Bb, G/B). Enter the original chord, NOT the transposed chord. Use a dash (-) to hide this marker.',orig==='?'?'':orig);if(answer===null)return;const next=answer.trim().replace(/\s+/g,'');if(next!=='-'&&next!==''&&!/^[A-G](?:#|b)?[a-zA-Z0-9+°()#b]*(?:\/[A-G](?:#|b)?[a-zA-Z0-9+°()]*)?(?:[-|][A-G](?:#|b)?[a-zA-Z0-9+°()]*)*$/.test(next)){window.alert('Please enter a valid chord such as A, F#m, Bb, G/B, D7, or a dash (-) to hide the marker.');return;}chordFixes[chordId(pg.page,t,atSongIndex)]=(next===''||next==='-')?'':next;try{localStorage.setItem(chordFixKey,JSON.stringify(chordFixes))}catch(e){}const pos=$('castScroller')?.scrollTop||0;render(false);if(readerMode==='split')requestAnimationFrame(()=>{if($('castScroller'))$('castScroller').scrollTop=pos;});}
 
 let view='overview',sid=0,songIndex=0,shift=0,currentSection=0,midiLoaded=false;
+let readerMode='whole'; // Reset to Whole Sheet whenever a song is newly opened.
 let completed={};try{completed=JSON.parse(localStorage.getItem('iththawo_played_v11')||'{}')||{}}catch(e){completed={}}
 const saved=(s,i)=>Boolean(completed[`${s}:${i}`]);
 function persist(){try{localStorage.setItem('iththawo_played_v11',JSON.stringify(completed))}catch(e){}}
@@ -109,19 +189,19 @@ function playedCount(si){return sessions[si].songs.filter((s,i)=>saved(si,i)).le
 function percent(si){return Math.round(100*playedCount(si)/sessions[si].songs.length)}
 function gauge(si){const val=percent(si);return `<div class="meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${val}"><div style="width:${val}%"></div></div><div class="meter-row"><span>❤ SESSION HEALTH · ${val}%</span><span>${playedCount(si)} of ${sessions[si].songs.length} songs played</span></div>`}
 function openSession(i){sid=i;view='session';location.hash=`sessions/${i}`;render(true)}
-function openSong(i){songIndex=i;view='reader';shift=0;currentSection=0;location.hash=`sessions/${sid}/${i}`;render(true)}
+function openSong(i,keepMode=false){songIndex=i;view='reader';shift=0;currentSection=0;if(!keepMode)readerMode='whole';location.hash=`sessions/${sid}/${i}`;render(true)}
 function backToSession(){view='session';location.hash=`sessions/${sid}`;render(true)}
 function goOverview(){view='overview';location.hash='sessions';render(true)}
 function markSong(i,done){completed[`${sid}:${i}`]=done;persist();render(false)}
-function selectTab(which){const isMidi=which==='midi';$('tabSessions').classList.toggle('active',!isMidi);$('tabMidi').classList.toggle('active',isMidi);$('sessionsPane').classList.toggle('hidden',isMidi);$('midiPane').classList.toggle('hidden',!isMidi);$('foot').classList.toggle('hidden',isMidi);$('scrollNav').classList.toggle('hidden',isMidi||view!=='reader');if(isMidi&&!midiLoaded){$('midiFrame').src='piano.html';midiLoaded=true;}if(!isMidi)render(false);}
-function render(scroll){const app=$('app');if(view==='overview')app.innerHTML=renderOverview();else if(view==='session')app.innerHTML=renderSession();else app.innerHTML=renderReader();$('scrollNav').classList.toggle('hidden',view!=='reader'||!$('midiPane').classList.contains('hidden'));if(scroll)window.scrollTo({top:0,behavior:'instant'});}
+function selectTab(which){const isMidi=which==='midi';if(isMidi){readerMode='whole';document.body.classList.remove('cast-active');}$('tabSessions').classList.toggle('active',!isMidi);$('tabMidi').classList.toggle('active',isMidi);$('sessionsPane').classList.toggle('hidden',isMidi);$('midiPane').classList.toggle('hidden',!isMidi);$('foot').classList.toggle('hidden',isMidi);$('scrollNav').classList.toggle('hidden',isMidi||readerMode==='split'||view!=='reader');if(isMidi&&!midiLoaded){$('midiFrame').src='piano.html';midiLoaded=true;}if(!isMidi)render(false);}
+function render(scroll){document.body.classList.toggle('cast-active',view==='reader'&&readerMode==='split');const app=$('app');if(view==='overview')app.innerHTML=renderOverview();else if(view==='session')app.innerHTML=renderSession();else app.innerHTML=renderReader();$('scrollNav').classList.toggle('hidden',view!=='reader'||readerMode==='split'||!$('midiPane').classList.contains('hidden'));if(scroll){if(view==='reader'){requestAnimationFrame(()=>{if(readerMode==='whole')$('whole-song-'+songIndex)?.scrollIntoView({block:'start',behavior:'instant'});});}else window.scrollTo({top:0,behavior:'instant'});}if(view==='reader'&&readerMode==='whole')requestAnimationFrame(updateNonstopTrack);}
 function renderOverview(){let total=sessions.reduce((n,s)=>n+s.songs.length,0);return `<div class="eyebrow">Your digital band songbook</div><h1 class="heading">Choose a Session</h1><p class="subtitle">Open a session, select a song and read its original Sinhala lyrics and chords. Every musician can choose independently on their own device.</p><div class="stats"><div class="stat"><small>Available sessions</small><b>${sessions.length}</b></div><div class="stat"><small>Songs indexed</small><b>${total}</b></div><div class="stat"><small>Completed locally</small><b>${Object.entries(completed).filter(([k,v])=>v&&/^\d+:\d+$/.test(k)).length}</b></div></div><div class="session-grid">${[5,6,0,1,2,3,4].map((i,order)=>{const s=sessions[i];return `<button class="session-tile ${i===5?'featured':''}" onclick="openSession(${i})"><div class="session-top"><span class="session-no">COLLECTION ${String(order+1).padStart(2,'0')}</span>${s.nonstop?'<span class="pill">NONSTOP</span>':'<span class="pill">SONGBOOK</span>'}</div><div class="tile-title">${esc(s.name)}</div>${gauge(i)}</button>`}).join('')}</div><p class="note" style="margin-top:23px">♫ Your MIDI piano and falling notes are available in the separate <b>MIDI Piano</b> tab. Completion tracking is private to this browser; it is not yet synchronized between members.</p>`}
-function renderSession(){let s=sessions[sid];return `<div class="crumb"><button class="back" onclick="goOverview()">← All sessions</button><span class="muted">/ ${esc(s.name)}</span></div><div class="session-head"><span class="eyebrow">${s.nonstop?'Continuous medley · Play in order':'Song notation session'}</span><h1>${esc(s.name)}</h1><p class="muted">${s.songs.length} songs · Original Sinhala/English sheet notation and musical keys</p>${gauge(sid)}<div class="head-actions"><button class="btn btn-cyan big-btn" onclick="openSong(0)">▶ ${s.nonstop?'Start nonstop':'Open first song'}</button><button class="btn big-btn" onclick="openPlayed()">☑ Played songs (${playedCount(sid)})</button></div></div><h2>Song index</h2><div class="song-list">${s.songs.map((song,i)=>`<button class="song-item ${saved(sid,i)?'done':''}" onclick="openSong(${i})" title="Open ${esc(song.title)}"><span class="song-index">${String(i+1).padStart(2,'0')}</span><span class="song-img-wrap"><img class="song-source" src="${img(song.rowImage)}" alt="${esc(song.title)} · ${esc(song.key)}" loading="lazy"></span><span class="song-key" title="${song.indexKey&&song.indexKey!==song.key?`Index displays ${esc(song.indexKey)}; notation sheet uses ${esc(song.key)}`:esc(song.key)}">${esc(song.indexKey||song.key)}</span><span class="song-check">${saved(sid,i)?'✓':'›'}</span></button>`).join('')}</div><p class="note" style="margin-top:17px">Each row is preserved from the uploaded session index. On nonstop sets, use the Next Song button inside the notation reader to follow the printed order.</p>`}
+function renderSession(){let s=sessions[sid];return `<div class="crumb"><button class="back" onclick="goOverview()">← All sessions</button><span class="muted">/ ${esc(s.name)}</span></div><div class="session-head"><span class="eyebrow">${s.nonstop?'Continuous medley · All songs flow together in Whole Sheet':'Song notation session'}</span><h1>${esc(s.name)}</h1><p class="muted">${s.songs.length} songs · Original Sinhala/English sheet notation and musical keys</p>${gauge(sid)}<div class="head-actions"><button class="btn btn-cyan big-btn" onclick="openSong(0)">▶ ${s.nonstop?'Start nonstop':'Open first song'}</button><button class="btn big-btn" onclick="openPlayed()">☑ Played songs (${playedCount(sid)})</button></div></div><h2>Song index</h2><div class="song-list">${s.songs.map((song,i)=>`<button class="song-item ${saved(sid,i)?'done':''}" onclick="openSong(${i})" title="Open ${esc(song.title)}"><span class="song-index">${String(i+1).padStart(2,'0')}</span><span class="song-img-wrap"><img class="song-source" src="${img(song.rowImage)}" alt="${esc(song.title)} · ${esc(song.key)}" loading="lazy"></span><span class="song-key" title="${song.indexKey&&song.indexKey!==song.key?`Index displays ${esc(song.indexKey)}; notation sheet uses ${esc(song.key)}`:esc(song.key)}">${esc(song.indexKey||song.key)}</span><span class="song-check">${saved(sid,i)?'✓':'›'}</span></button>`).join('')}</div><p class="note" style="margin-top:17px">Each row is preserved from the uploaded session index. On nonstop sets, Whole Sheet automatically continues through all songs in order; use the large scrolling arrows while playing.</p>`}
 const SHARP=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],FLAT=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'];
 const PC={C:0,'C#':1,Db:1,D:2,'D#':3,Eb:3,E:4,F:5,'F#':6,Gb:6,G:7,'G#':8,Ab:8,A:9,'A#':10,Bb:10,B:11};
-function transposeChord(input,amount){
+function transposeChord(input,amount,atSongIndex=songIndex){
  if(!amount||!input||input==='?')return input;
- const originalKey=sessions[sid].songs[songIndex].key;const km=/^([A-G](?:#|b)?)(m?)/.exec(originalKey);const tonic=km?(PC[km[1]]+amount%12+12)%12:-1;const preferFlat=/b/.test(input)||[1,3,10].includes(tonic)||(tonic===8&&km?.[2]!=='m')||[5,6].includes(tonic);
+ const originalKey=sessions[sid].songs[atSongIndex].key;const km=/^([A-G](?:#|b)?)(m?)/.exec(originalKey);const tonic=km?(PC[km[1]]+amount%12+12)%12:-1;const preferFlat=/b/.test(input)||[1,3,10].includes(tonic)||(tonic===8&&km?.[2]!=='m')||[5,6].includes(tonic);
  const names=preferFlat?FLAT:SHARP;
  const tr=root=>names[((PC[root]+amount)%12+12)%12];
  return String(input).split(/([|–-])/).map(part=>{
@@ -133,27 +213,106 @@ function transposeChord(input,amount){
   return tr(m[1])+m[2]+(m[3]&&PC[m[3]]!==undefined?'/'+tr(m[3])+(m[4]||''):'');
  }).join('');
 }
-function transposeKey(k,n){return transposeChord(k,n)}
+function transposeKey(k,n,atSongIndex=songIndex){return transposeChord(k,n,atSongIndex)}
 function textLink(song){return esc(song.title)}
 function countUnverified(song){return song.sheet.reduce((acc,pg)=>acc+pg.chords.filter(t=>originalChord(pg.page,t)==='?').length,0)}
-function songSections(song){return song.sheet.flatMap((pg,pi)=>(pg.sectionViews||[]).map(q=>({...q,pi,sourcePage:pg.page})));}
+function songSections(song){
+ const explicit=song.sheet.flatMap((pg,pi)=>(pg.sectionViews||[]).map(q=>({...q,pi,sourcePage:pg.page})));
+ return explicit.length?explicit:song.sheet.map((pg,pi)=>({title:'Full notation '+(song.sheet.length>1?`· Page ${pi+1}`:''),pi,sourcePage:pg.page,image:pg.compact,x:0,y:pg.top,w:pg.w,h:pg.bottom-pg.top}));
+}
+function modeButtons(){return `<div class="view-mode-switch" role="group" aria-label="Notation display"><button type="button" class="view-mode ${readerMode==='whole'?'active':''}" aria-pressed="${readerMode==='whole'}" onclick="setReaderMode('whole')">▤ Whole Sheet</button><button type="button" class="view-mode ${readerMode==='split'?'active':''}" aria-pressed="${readerMode==='split'}" onclick="setReaderMode('split')">▣ Cast to TV</button></div>`;}
 function renderReader(){
- const s=sessions[sid],song=s.songs[songIndex],next=s.songs[songIndex+1],done=saved(sid,songIndex),val=transposeKey(song.key,shift),sections=songSections(song);
- currentSection=Math.max(0,Math.min(currentSection,sections.length-1));
- const active=sections[currentSection],original=shift===0,prev=sections[currentSection-1],following=sections[currentSection+1];
- const sectionButtons=sections.map((q,i)=>`<button type="button" class="section-chip ${i===currentSection?'active':''}" aria-current="${i===currentSection?'step':'false'}" onclick="changeSection(${i})"><span class="section-number">${String(i+1).padStart(2,'0')}</span><span>${esc(q.title)}</span></button>`).join('');
- return `<div class="crumb"><button class="back" onclick="backToSession()">← ${esc(s.name)}</button><span class="muted">Song ${songIndex+1} of ${s.songs.length}</span></div>
- <div class="reader-header"><div class="reader-head-top"><div><div class="eyebrow">${s.nonstop?'♪ Nonstop sequence':'♪ Song notation'} · ${esc(s.name)}</div><h1 class="reader-title">${esc(song.title)}</h1><div class="muted">Original key: ${esc(song.key)}${song.indexKey&&song.indexKey!==song.key?` · Index ${esc(song.indexKey)}`:""} · ${sections.length} section${sections.length!==1?'s':''}</div></div><div class="key-chip" id="keyChip">KEY ${esc(val)}</div></div>
- <div class="reader-head-bottom"><div class="transpose"><button onclick="changeTranspose(-1)" aria-label="Transpose one semitone down">−</button><strong id="semitoneLabel">${shift>0?'+':''}${shift} semitones</strong><button onclick="changeTranspose(1)" aria-label="Transpose one semitone up">+</button><button class="reset" onclick="changeTranspose(-shift)">RESET</button></div>
+ const s=sessions[sid],song=s.songs[songIndex],next=s.songs[songIndex+1],done=saved(sid,songIndex),val=transposeKey(song.key,shift);
+ if(readerMode==='split')return renderCastReader();
+ return `<div class="crumb"><button class="back" onclick="backToSession()">← ${esc(s.name)}</button><span class="muted">Song ${songIndex+1} of ${s.songs.length}${s.nonstop?' · Continuous nonstop reader':''}</span></div>
+ <div class="reader-header"><div class="reader-head-top"><div><div class="eyebrow">${s.nonstop?'♪ NONSTOP · PLAY IN ORDER':'♪ SONG NOTATION'} · ${esc(s.name)}</div><h1 class="reader-title">${esc(song.title)}</h1><div class="muted">Original key: ${esc(song.key)}${song.indexKey&&song.indexKey!==song.key?` · Index ${esc(song.indexKey)}`:''} · ${song.sheet.length} full notation page${song.sheet.length!==1?'s':''}</div></div><div class="key-chip">KEY ${esc(val)}</div></div>
+ <div class="reader-head-bottom">${modeButtons()}<div class="transpose"><button onclick="changeTranspose(-1)" aria-label="Transpose one semitone down">−</button><strong id="semitoneLabel">${shift>0?'+':''}${shift} semitones</strong><button onclick="changeTranspose(1)" aria-label="Transpose one semitone up">+</button><button class="reset" onclick="changeTranspose(-shift)">RESET</button></div>
  <button class="btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'✓ Mark played'}</button></div></div>
- ${!original?`<p class="note chord-help" style="margin-bottom:13px"><b>Transpose mode:</b> printed chords are hidden and replacements appear in <span class="legend-green">green</span>. Tap a chord to correct it. <b>?</b> means a chord needs identification (${countUnverified(song)} across this song). ${song.sheet.every(p=>p.verifiedChordMap)?'This chart has reviewed chord positions.':''} Verify any transposition before performing; RESET shows the original sheet.</p>`:''}
- <div class="section-status" id="sectionStatus"><div><div class="section-meta">NOW PLAYING · SECTION ${currentSection+1} OF ${sections.length}</div><h2>${esc(active.title)}</h2><div class="section-page-label">Source PDF page ${active.sourcePage+1} · ${esc(song.title)}</div></div><button type="button" class="btn btn-ghost" onclick="jumpTop()">↑ Top</button></div>
- <div class="section-progress-track"><div style="width:${(currentSection+1)/sections.length*100}%"></div></div>
- <div class="performance section-performance" id="section-stage"><aside class="section-panel"><div class="section-label">CHOOSE A SECTION</div>${sectionButtons}</aside>
- <div class="sheet-viewport"><div id="sectionSheet" class="section-sheet">${renderSectionSurface(song,active)}</div>
- <div class="section-movers"><button type="button" class="section-move previous" ${prev?'':'disabled'} onclick="changeSection(${currentSection-1})"><span class="move-arrow">↑</span><span>PREVIOUS SECTION<strong>${prev?esc(prev.title):'Beginning of song'}</strong></span></button><button type="button" class="section-move next" ${following?'':'disabled'} onclick="changeSection(${currentSection+1})"><span>NEXT SECTION<strong>${following?esc(following.title):'Last section'}</strong></span><span class="move-arrow">↓</span></button></div>
- <p class="note">Read one complete section at a time. Choose a section above or use the oversized ↑ ↓ buttons. Long sections scroll normally; the arrows move to the previous or next section when you reach an end. The original sheet is available with Reset.</p></div></div>
- <div class="reader-tools"><button class="btn big-btn" onclick="backToSession()">≡ Song list</button><button class="btn big-btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'☐ Mark played'}</button>${next?`<button class="btn btn-primary big-btn next-primary" onclick="nextSong()">Next song →<span class="next-preview">${textLink(next)} (${esc(next.key)})</span></button>`:`<button class="btn btn-gold big-btn next-primary" onclick="finishSession()">★ Finish session <span class="next-preview">Mark final song complete</span></button>`}</div>`;
+ ${shift?`<p class="note chord-help" style="margin-bottom:13px"><b>Transpose mode:</b> recognized replacements appear in <span class="legend-green">green</span>. Tap a chord to correct it. <b>?</b> indicates an unverified chord. Check uncertain chords before performing. RESET restores the original sheet.</p>`:''}
+ <p class="reading-note"><strong>Whole Sheet (default):</strong> All notation pages are shown in full. ${s.nonstop?'For nonstop sets, every song flows continuously in order.':'Multi-page songs scroll from one page to the next.'} Press <b>Cast to TV</b> for a clean, section-by-section performance screen with oversized navigation buttons. To show it on a television, use your device's AirPlay, Chromecast screen/tab mirroring, or an HDMI connection.</p>
+ ${renderWholeReader(s)}
+ <div class="reader-tools"><button class="btn big-btn" onclick="backToSession()">≡ Song list</button><button class="btn big-btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'☐ Mark played'}</button>${s.nonstop?`<button class="btn btn-gold big-btn next-primary" onclick="finishNonstop()">★ Finish nonstop set<span class="next-preview">Mark all songs in this sequence played</span></button>`:next?`<button class="btn btn-primary big-btn next-primary" onclick="nextSong()">Next song →<span class="next-preview">${textLink(next)} (${esc(next.key)})</span></button>`:`<button class="btn btn-gold big-btn next-primary" onclick="finishSession()">★ Finish session <span class="next-preview">Mark final song complete</span></button>`}</div>`;
+}
+function renderCastReader(){
+ const s=sessions[sid],song=s.songs[songIndex],entries=songSections(song),next=s.songs[songIndex+1],previous=s.songs[songIndex-1];
+ currentSection=Math.max(0,Math.min(currentSection,entries.length-1));
+ const active=entries[currentSection];
+ const canPrev=currentSection>0||(s.nonstop&&songIndex>0);
+ const finishAtEnd=s.nonstop&&!next&&currentSection===entries.length-1;
+ const canNext=currentSection<entries.length-1||(s.nonstop&&Boolean(next))||finishAtEnd;
+ const prevTitle=currentSection>0?entries[currentSection-1].title:(previous?.title||'Start of song');
+ const nextTitle=currentSection<entries.length-1?entries[currentSection+1].title:(next?.title||(s.nonstop?'Complete the nonstop set':'End of song'));
+ const prevCaption=currentSection>0?'PREVIOUS SECTION':previous&&s.nonstop?'PREVIOUS SONG':'START OF SONG';
+ const nextCaption=currentSection<entries.length-1?'NEXT SECTION':next&&s.nonstop?'NEXT SONG':finishAtEnd?'FINISH SET':'END OF SONG';
+ const count=`${currentSection+1} / ${entries.length}`;
+ const jumpButtons=entries.map((entry,i)=>`<button type="button" class="cast-picker ${i===currentSection?'active':''}" aria-pressed="${i===currentSection}" onclick="changeSection(${i})"><span class="cast-count">${i+1}.</span>${esc(entry.title)}</button>`).join('');
+ return `<div class="cast-screen" id="castScreen" role="region" aria-label="Cast to TV notation presentation">
+ <header class="cast-top"><div class="cast-top-text"><div class="cast-overline">${s.nonstop?`NONSTOP · SONG ${songIndex+1} OF ${s.songs.length}`:'AMERICAN ITHTHAWO · TV PERFORMANCE'}</div><div class="cast-title" title="${esc(song.title)}">${esc(song.title)}</div></div><div class="cast-top-actions"><span class="cast-key">${esc(transposeKey(song.key,shift))}</span><button class="cast-utility cast-full" onclick="enableCastFullscreen()" title="Expand presentation">⛶ Full screen</button><button class="cast-utility cast-exit" onclick="setReaderMode('whole')" aria-label="Exit Cast to TV mode">✕ Exit TV</button></div></header>
+ <div class="cast-section-row"><div class="cast-pickers" role="group" aria-label="Jump to song section">${jumpButtons}</div>${s.nonstop&&next?`<button type="button" class="cast-next-song" onclick="advanceSplitSong(1)" title="Skip to next nonstop song">NEXT SONG →<strong>${esc(next.title)}</strong></button>`:""}</div>
+ <div class="cast-middle"><div class="cast-scroll" id="castScroller" tabindex="0" aria-label="Scroll the selected song section"><div class="cast-sheet-holder"><div class="cast-section-heading"><span>${esc(active.title)}</span><span class="cast-page-name">Section ${count} · Source page ${active.sourcePage+1}</span></div>${renderSectionSurface(song,active)}</div></div>
+ <div class="cast-scroll-side"><button type="button" onclick="castScroll(-1)" title="Scroll up, or previous section"><span aria-hidden="true">↑</span><span>UP</span></button><button type="button" onclick="castScroll(1)" title="Scroll down, or next section"><span aria-hidden="true">↓</span><span>DOWN</span></button></div></div>
+ <nav class="cast-footer" aria-label="Section navigation"><button type="button" class="cast-step" ${canPrev?'':'disabled'} onclick="castAdjacent(-1)"><span class="cast-step-arrow">←</span><span>${prevCaption}<strong>${esc(prevTitle)}</strong></span></button>
+ <div class="cast-center"><b>${count}</b><span>SECTIONS</span><div class="cast-transpose"><button title="Transpose down" aria-label="Transpose down a semitone" onclick="changeTranspose(-1)">−</button><small>${shift>0?'+':''}${shift}</small><button title="Transpose up" aria-label="Transpose up a semitone" onclick="changeTranspose(1)">+</button></div></div>
+ <button type="button" class="cast-step next" ${canNext?'':'disabled'} onclick="${finishAtEnd?'finishNonstop()':'castAdjacent(1)'}"><span>${nextCaption}<strong>${esc(nextTitle)}</strong></span><span class="cast-step-arrow">→</span></button></nav></div>`;
+}
+function castAdjacent(dir){changeSection(currentSection+dir);}
+function castScroll(dir){
+ const panel=$('castScroller');if(!panel)return;
+ const room=panel.scrollHeight-panel.clientHeight,step=Math.max(130,Math.round(panel.clientHeight*.70));
+ if(dir>0){if(panel.scrollTop<room-7){panel.scrollTo({top:Math.min(room,panel.scrollTop+step),behavior:'smooth'});return;}}
+ else {if(panel.scrollTop>7){panel.scrollTo({top:Math.max(0,panel.scrollTop-step),behavior:'smooth'});return;}}
+ castAdjacent(dir);
+}
+async function enableCastFullscreen(){
+ if(!document.fullscreenElement && document.documentElement.requestFullscreen){
+  try{await document.documentElement.requestFullscreen()}catch(e){/* TV presentation still fills the browser viewport on unsupported phones. */}
+ }
+}
+function renderWholeReader(s){
+ const entries=s.nonstop?s.songs.map((song,i)=>({song,i})): [{song:s.songs[songIndex],i:songIndex}];
+ return `<div id="wholeSheet" class="whole-reader" data-nonstop="${s.nonstop}">
+ ${s.nonstop?`<div class="nonstop-trackbar" id="nonstopTrack" aria-live="off"><span class="indicator">NONSTOP • <span id="nonstopPosition">${songIndex+1} / ${s.songs.length}</span></span><span class="current-title" id="nonstopCurrentTitle">${esc(s.songs[songIndex].title)}</span><span class="current-key" id="nonstopCurrentKey">${esc(s.songs[songIndex].key)}</span></div>`:''}
+ <div class="whole-sheet-wrap">${entries.map(({song,i})=>`<article class="whole-song" id="whole-song-${i}" data-song-index="${i}"><div class="whole-song-header"><div><span class="whole-song-order">${s.nonstop?'NONSTOP · ':''}SONG ${i+1} OF ${s.songs.length}</span><h2>${esc(song.title)}</h2><div class="whole-song-key">KEY ${esc(transposeKey(song.key,shift,i))}${shift?` · ${shift>0?'+':''}${shift} semitones`:''}</div></div><div class="whole-song-tools"><button class="btn ${saved(sid,i)?'btn-cyan':''}" onclick="markWholeSong(${i},${!saved(sid,i)})">${saved(sid,i)?'✓ Played':'☐ Mark played'}</button></div></div>
+ ${song.sheet.map((pg,pi)=>renderWholePage(song,pg,pi,i)).join('')}</article>`).join('')}</div>
+ <div class="whole-note-bottom">${s.nonstop?'★ End of nonstop set. You have reached the final song. Mark songs as played above or view the session health in the song list.':'End of notation. If the song has more than one page, all pages are shown above.'}</div></div>`;
+}
+function renderWholePage(song,pg,pi,atSongIndex){
+ // Compact images include all printed notation, without unused bottom-page whitespace.
+ const source=shift?blankChordAsset(pg.compact):pg.compact;
+ let overlays='';const actualHeight=pg.bottom-pg.top;
+ if(shift)pg.chords.forEach((t,ti)=>{
+  if(t.y<pg.top||t.y>=pg.bottom||t.x<0||t.x>pg.w)return;
+  const orig=originalChord(pg.page,t,atSongIndex);if(!orig)return;
+  const unknown=orig==='?',tr=unknown?'?':transposeChord(orig,shift,atSongIndex),out=t.optional?'('+tr+')':tr;
+  const x=t.x/pg.w*100,y=(t.y-pg.top)/actualHeight*100;
+  const font=Math.max(.8,Math.min(2.4,(t.h+2)/pg.w*100));
+  const label=unknown?'Unrecognized chord: tap to enter original':`${orig} becomes ${out}. Tap to correct original chord.`;
+  overlays+=`<button type="button" class="chord-overlay ${unknown?'unread':''}" style="left:${x.toFixed(3)}%;top:${y.toFixed(3)}%;font-size:${font.toFixed(3)}cqw" onclick="editChord(${pi},${ti},${atSongIndex})" title="${esc(label)}" aria-label="${esc(label)}">${esc(out)}</button>`;
+ });
+ return `<div class="whole-page"><div class="page-note">${song.sheet.length>1?`PAGE ${pi+1} OF ${song.sheet.length} · `:''}${esc(song.title)}</div><div class="sheet-surface full-surface"><img draggable="false" style="aspect-ratio:${pg.w}/${actualHeight}" src="${img(source)}" alt="${esc(song.title)} — full notation page ${pi+1}${shift?' with green transposed chords':''}" loading="${pi===0?'eager':'lazy'}" decoding="async">${overlays}</div></div>`;
+}
+function setReaderMode(mode){
+ if((mode!=='whole'&&mode!=='split')||mode===readerMode)return;
+ if(mode==='split'&&sessions[sid].nonstop){const i=currentNonstopSong();if(i>=0){songIndex=i;history.replaceState(null,'',`#sessions/${sid}/${songIndex}`);}}
+ readerMode=mode;currentSection=0;
+ if(mode==='whole'&&document.fullscreenElement){document.exitFullscreen?.().catch(()=>{});}
+ render(false);
+ if(mode==='whole')requestAnimationFrame(()=>$('whole-song-'+songIndex)?.scrollIntoView({block:'start',behavior:'instant'}));
+ else requestAnimationFrame(()=>{$('castScroller')?.focus({preventScroll:true});document.querySelector('.cast-picker.active')?.scrollIntoView({inline:'nearest',block:'nearest'});});
+}
+function markWholeSong(i,done){completed[`${sid}:${i}`]=done;persist();const y=window.scrollY;render(false);window.scrollTo({top:y,behavior:'instant'});}
+function currentNonstopSong(){
+ const blocks=document.querySelectorAll('#wholeSheet .whole-song');if(!blocks.length)return songIndex;
+ const scan=window.innerHeight*.34+90;let current=Number(blocks[0].dataset.songIndex);
+ for(const el of blocks){if(el.getBoundingClientRect().top<=scan)current=Number(el.dataset.songIndex);else break;}
+ return current;
+}
+function updateNonstopTrack(){
+ if(readerMode!=='whole'||!sessions[sid]?.nonstop)return;
+ const i=currentNonstopSong(),s=sessions[sid],song=s.songs[i];if(!song)return;
+ if($('nonstopPosition'))$('nonstopPosition').textContent=`${i+1} / ${s.songs.length}`;
+ if($('nonstopCurrentTitle'))$('nonstopCurrentTitle').textContent=song.title;
+ if($('nonstopCurrentKey'))$('nonstopCurrentKey').textContent=transposeKey(song.key,shift,i);
 }
 function renderSectionSurface(song,section){
  const pg=song.sheet[section.pi],source=shift?blankChordAsset(section.image):section.image;
@@ -171,28 +330,68 @@ function renderSectionSurface(song,section){
 }
 function changeSection(index){
  const entries=songSections(sessions[sid].songs[songIndex]);
- if(index<0||index>=entries.length)return;
+ if(index<0){if(sessions[sid].nonstop&&songIndex>0)advanceSplitSong(-1);return;}
+ if(index>=entries.length){if(sessions[sid].nonstop&&songIndex<sessions[sid].songs.length-1)advanceSplitSong(1);return;}
  currentSection=index;render(false);
- const target=$('sectionStatus');if(target)target.scrollIntoView({block:'start',behavior:'instant'});
+ if(readerMode==='split')requestAnimationFrame(()=>{$('castScroller')?.scrollTo({top:0,behavior:'instant'});document.querySelector('.cast-picker.active')?.scrollIntoView({inline:'nearest',block:'nearest'});});
+}
+function advanceSplitSong(dir){
+ if(!sessions[sid].nonstop)return;
+ const target=songIndex+dir;if(target<0||target>=sessions[sid].songs.length)return;
+ if(dir>0)completed[`${sid}:${songIndex}`]=true;
+ persist();songIndex=target;currentSection=dir<0?Math.max(0,songSections(sessions[sid].songs[target]).length-1):0;
+ // The same transposition amount remains active throughout the nonstop sequence.
+ const targetHash=`#sessions/${sid}/${target}`;if(location.hash!==targetHash)history.replaceState(null,'',targetHash);
+ render(false);requestAnimationFrame(()=>{$('castScroller')?.scrollTo({top:0,behavior:'instant'});});
+}
+function scrollWhole(direction){
+ const root=$('wholeSheet');if(!root)return;
+ const rect=root.getBoundingClientRect(),absTop=window.scrollY+rect.top,absEnd=window.scrollY+rect.bottom;
+ const viewport=window.innerHeight,step=Math.max(240,Math.round(viewport*.70));
+ const minY=Math.max(0,absTop-100),maxY=Math.max(minY,absEnd-viewport+22);
+ const target=direction>0?Math.min(maxY,Math.max(minY,window.scrollY+step)):Math.max(minY,window.scrollY-step);
+ if(Math.abs(target-window.scrollY)>2){window.scrollTo({top:target,behavior:'smooth'});window.setTimeout(updateNonstopTrack,360);}
 }
 function scrollOrSection(direction){
+ if(readerMode==='whole'){scrollWhole(direction);return;}
  const sheet=$('sectionSheet');if(!sheet)return;
  const rect=sheet.getBoundingClientRect(),vh=window.innerHeight;
  if(direction>0){
-  if(rect.bottom>vh-30){window.scrollBy({top:Math.min(Math.max(240,vh*.72),Math.max(0,rect.bottom-vh+100)),behavior:'smooth'});return;}
+  if(rect.bottom>vh-25){window.scrollBy({top:Math.min(Math.max(210,vh*.67),Math.max(0,rect.bottom-vh+110)),behavior:'smooth'});return;}
   changeSection(currentSection+1);
  }else{
-  if(rect.top<120){window.scrollBy({top:-Math.max(200,vh*.68),behavior:'smooth'});return;}
+  if(rect.top<110){window.scrollBy({top:-Math.max(200,vh*.66),behavior:'smooth'});return;}
   changeSection(currentSection-1);
  }
 }
-function jumpTop(){const el=$('sectionStatus');el?.scrollIntoView({block:'start',behavior:'smooth'});}
-function changeTranspose(delta){shift=Math.max(-24,Math.min(24,shift+delta));render(false)}
+function jumpTop(){const el=$(readerMode==='split'?'sectionStatus':'wholeSheet');el?.scrollIntoView({block:'start',behavior:'smooth'});}
+function changeTranspose(delta){const offset=$('castScroller')?.scrollTop||0;shift=Math.max(-24,Math.min(24,shift+delta));render(false);if(readerMode==='split')requestAnimationFrame(()=>{if($('castScroller'))$('castScroller').scrollTop=offset;});}
 function nextSong(){completed[`${sid}:${songIndex}`]=true;persist();const last=sessions[sid].songs.length;if(songIndex<last-1)openSong(songIndex+1);else backToSession()}
 function finishSession(){completed[`${sid}:${songIndex}`]=true;persist();backToSession()}
+function finishNonstop(){if(!sessions[sid].nonstop)return;for(let i=songIndex;i<sessions[sid].songs.length;i++)completed[`${sid}:${i}`]=true;persist();backToSession()}
 function openPlayed(){const s=sessions[sid];$('playedTitle').textContent=`Played Songs · ${s.name}`;const done=s.songs.map((so,i)=>({...so,i})).filter(x=>saved(sid,x.i));$('playedItems').innerHTML=done.length?done.map(x=>`<div class="played-item"><div><b>${x.i+1}. ${esc(x.title)}</b><div class="muted">Key ${esc(x.key)}</div></div><button onclick="unplay(${x.i})">Undo</button></div>`).join(''):'<p class="muted">No songs completed yet. Mark a song as played to track session health.</p>';$('playedDialog').showModal()}
 function unplay(i){completed[`${sid}:${i}`]=false;persist();render(false);openPlayed()}
-function updateRoute(){const h=decodeURIComponent(location.hash.slice(1));if(h==='midi'){selectTab('midi');return;}selectTab('sessions');const m=/^sessions\/(\d+)(?:\/(\d+))?$/.exec(h);if(m&&sessions[Number(m[1])]){sid=Number(m[1]);const n=Number(m[2]);if(m[2]!==undefined&&sessions[sid].songs[n]){view='reader';songIndex=n}else view='session'}else view='overview';shift=0;currentSection=0;render(true)}
+function updateRoute(){
+ const h=decodeURIComponent(location.hash.slice(1));if(h==='midi'){selectTab('midi');return;}
+ selectTab('sessions');const m=/^sessions\/(\d+)(?:\/(\d+))?$/.exec(h);
+ if(m&&sessions[Number(m[1])]){
+  const incomingSid=Number(m[1]),incomingIndex=Number(m[2]);
+  if(m[2]!==undefined&&sessions[incomingSid].songs[incomingIndex]){
+   if(view!=='reader'||sid!==incomingSid||songIndex!==incomingIndex){readerMode='whole';shift=0;currentSection=0;}
+   sid=incomingSid;view='reader';songIndex=incomingIndex;
+  }else{sid=incomingSid;view='session';readerMode='whole';shift=0;currentSection=0;}
+ }else{view='overview';readerMode='whole';shift=0;currentSection=0;}
+ render(true);
+}
+window.addEventListener('scroll',()=>{if(view==='reader'&&readerMode==='whole')requestAnimationFrame(updateNonstopTrack)},{passive:true});
+window.addEventListener('keydown',e=>{if(readerMode!=='split'||view!=='reader')return;
+ if(['INPUT','TEXTAREA'].includes(document.activeElement?.tagName))return;
+ if(e.key==='Escape'){e.preventDefault();setReaderMode('whole');}
+ else if(e.key==='ArrowRight'){e.preventDefault();castAdjacent(1);}
+ else if(e.key==='ArrowLeft'){e.preventDefault();castAdjacent(-1);}
+ else if(e.key==='PageDown'||e.key==='ArrowDown'){e.preventDefault();castScroll(1);}
+ else if(e.key==='PageUp'||e.key==='ArrowUp'){e.preventDefault();castScroll(-1);}
+});
 $('tabSessions').addEventListener('click',()=>{if(location.hash==='#midi'){location.hash='sessions'}else selectTab('sessions')});$('tabMidi').addEventListener('click',()=>{if(location.hash!=='#midi')location.hash='midi';else selectTab('midi')});$('scrollDown').onclick=()=>scrollOrSection(1);$('scrollUp').onclick=()=>scrollOrSection(-1);$('closePlayed').onclick=()=>$('playedDialog').close();$('playedDialog').addEventListener('click',e=>{if(e.target===$('playedDialog'))$('playedDialog').close()});window.addEventListener('hashchange',updateRoute);updateRoute();
 </script>
 </body></html>
