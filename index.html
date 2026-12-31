@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#100624"><meta name="description" content="American Iththawo band songbook — Sinhala lyrics, chords, session setlists, transposition and MIDI piano.">
-<title>American Iththawo · Live Band Dashboard V13</title>
+<title>American Iththawo · Live Band Dashboard V14</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
 :root{color-scheme:dark;--bg:#0a061d;--panel:#17102e;--panel2:#221237;--line:#77418a;--ink:#fff7ff;--dim:#c1accf;--cyan:#11eaff;--pink:#ff30bd;--gold:#ffcf52;--green:#83ffbd;--safe-top:env(safe-area-inset-top,0px)}
@@ -27,7 +27,7 @@ dialog{background:linear-gradient(140deg,#23133c,#120b29);color:#fff;border:1px 
 <main id="midiPane" class="hidden"><div class="midi-container"><iframe id="midiFrame" class="midi-frame" title="Original American Iththawo MIDI Piano Studio" allow="autoplay"></iframe></div></main>
 <div id="scrollNav" class="float-nav hidden"><button type="button" aria-label="Scroll up" title="Scroll up" id="scrollUp">↑<span>SCROLL UP</span></button><button type="button" aria-label="Scroll down" title="Scroll down" class="down" id="scrollDown">↓<span>SCROLL DOWN</span></button></div>
 <dialog id="playedDialog"><h2 id="playedTitle">Played songs</h2><div id="playedItems" class="played-list"></div><button class="btn btn-cyan" id="closePlayed">Close</button></dialog>
-<footer class="footer" id="foot">AMERICAN ITHTHAWO · V13 · Setlist progress is saved privately on this device · Original sheet images from uploaded PDFs</footer>
+<footer class="footer" id="foot">AMERICAN ITHTHAWO · V14 · Setlist progress is saved privately on this device · Original sheet images from uploaded PDFs</footer>
 <script src="catalog.js"></script>
 <script>
 'use strict';
@@ -38,10 +38,25 @@ const $=id=>document.getElementById(id);
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const img=name=>imageData[name]||'';
 const blankChordAsset=name=>name.replace(/\.webp$/,'_transpose.webp');
-let chordFixes={};try{chordFixes=JSON.parse(localStorage.getItem('iththawo_chord_corrections_v13')||'{}')||{}}catch(e){chordFixes={}}
+const chordFixKey='iththawo_chord_corrections_v14';
+let chordFixes={};
+try {
+ const current=localStorage.getItem(chordFixKey);
+ if(current){chordFixes=JSON.parse(current)||{}}
+ else{
+  chordFixes=JSON.parse(localStorage.getItem('iththawo_chord_corrections_v13')||'{}')||{};
+  // Keep existing corrections for other songs, but discard old false
+  // detection markers for Perfect (Session 1, PDF pages 13–14).
+  for(const k of Object.keys(chordFixes))if(k.startsWith('5:11:12:')||k.startsWith('5:11:13:'))delete chordFixes[k];
+  localStorage.setItem(chordFixKey,JSON.stringify(chordFixes));
+ }
+}catch(e){chordFixes={}}
+
+// The reviewed Perfect black-chord positions replace V13's incorrect lyric-marker positions.
+for(const k of Object.keys(chordFixes))if(k.startsWith('5:11:12:')||k.startsWith('5:11:13:'))delete chordFixes[k];
 function chordId(page,t){return `${sid}:${songIndex}:${page}:${t.x}:${t.y}`;}
 function originalChord(page,t){let key=chordId(page,t);return Object.prototype.hasOwnProperty.call(chordFixes,key)?chordFixes[key]:t.t;}
-function editChord(pi,idx){const pg=sessions[sid].songs[songIndex].sheet[pi],t=pg.chords[idx];if(!t)return;const orig=originalChord(pg.page,t);const answer=window.prompt('Original chord from the source sheet (for example: A, F#m, Bb, G/B). Enter the original chord, NOT the transposed chord. Use a dash (-) to hide this marker.',orig==='?'?'':orig);if(answer===null)return;const next=answer.trim().replace(/\s+/g,'');if(next!=='-'&&next!==''&&!/^[A-G](?:#|b)?[a-zA-Z0-9+°()#b]*(?:\/[A-G](?:#|b)?[a-zA-Z0-9+°()]*)?(?:[-|][A-G](?:#|b)?[a-zA-Z0-9+°()]*)*$/.test(next)){window.alert('Please enter a valid chord such as A, F#m, Bb, G/B, D7, or a dash (-) to hide the marker.');return;}chordFixes[chordId(pg.page,t)]=(next===''||next==='-')?'':next;try{localStorage.setItem('iththawo_chord_corrections_v13',JSON.stringify(chordFixes))}catch(e){}render(false);}
+function editChord(pi,idx){const pg=sessions[sid].songs[songIndex].sheet[pi],t=pg.chords[idx];if(!t)return;const orig=originalChord(pg.page,t);const answer=window.prompt('Original chord from the source sheet (for example: A, F#m, Bb, G/B). Enter the original chord, NOT the transposed chord. Use a dash (-) to hide this marker.',orig==='?'?'':orig);if(answer===null)return;const next=answer.trim().replace(/\s+/g,'');if(next!=='-'&&next!==''&&!/^[A-G](?:#|b)?[a-zA-Z0-9+°()#b]*(?:\/[A-G](?:#|b)?[a-zA-Z0-9+°()]*)?(?:[-|][A-G](?:#|b)?[a-zA-Z0-9+°()]*)*$/.test(next)){window.alert('Please enter a valid chord such as A, F#m, Bb, G/B, D7, or a dash (-) to hide the marker.');return;}chordFixes[chordId(pg.page,t)]=(next===''||next==='-')?'':next;try{localStorage.setItem(chordFixKey,JSON.stringify(chordFixes))}catch(e){}render(false);}
 
 let view='overview',sid=0,songIndex=0,shift=0,layout=window.matchMedia('(max-width:700px)').matches?'columns':'page',midiLoaded=false;
 let completed={};try{completed=JSON.parse(localStorage.getItem('iththawo_played_v11')||'{}')||{}}catch(e){completed={}}
@@ -81,7 +96,7 @@ return `<div class="crumb"><button class="back" onclick="backToSession()">← ${
 <div class="reader-head-bottom"><div class="transpose"><button onclick="changeTranspose(-1)" aria-label="Transpose one semitone down">−</button><strong id="semitoneLabel">${shift>0?'+':''}${shift} semitones</strong><button onclick="changeTranspose(1)" aria-label="Transpose one semitone up">+</button><button class="reset" onclick="changeTranspose(-shift)">RESET</button></div>
 <div class="reader-layout"><button class="btn layout-opt ${layout==='page'?'active':''}" onclick="changeLayout('page')">▣ Page</button><button class="btn layout-opt ${layout==='columns'?'active':''}" onclick="changeLayout('columns')">▥ Columns</button></div>
 <button class="btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'✓ Mark played'}</button></div></div>
-${!original?`<p class="note chord-help" style="margin-bottom:13px"><b>Transpose mode:</b> the original <span class="legend-green">red chord ink is hidden</span> and replacement chords are displayed in <span class="legend-green">green</span>. Tap a green chord to correct its <b>original</b> name. <b>?</b> means the source chord could not be read confidently—tap it to identify it. <b>${countUnverified(song)} chord markers need review.</b> Your corrections are saved in this browser. Please check the transposed chords before a performance; RESET shows the unchanged original sheet.</p>`:''}
+${!original?`<p class="note chord-help" style="margin-bottom:13px"><b>Transpose mode:</b> the original <span class="legend-green">printed chord symbols are hidden</span> and replacement chords are displayed in <span class="legend-green">green</span>. Tap a green chord to correct its <b>original</b> name. <b>?</b> means the source chord could not be read confidently—tap it to identify it. <b>${countUnverified(song)} chord markers need review.</b> ${song.sheet.every(p=>p.verifiedChordMap)?'This chart uses manually checked black chord positions from the original G-major notation.':''} Your corrections are saved in this browser. Please check the transposed chords before a performance; RESET shows the unchanged original sheet.</p>`:''}
 <div class="performance"><aside class="section-panel"><div class="section-label">JUMP TO</div><button class="section-chip" onclick="jumpTop()">↑ Top</button>${sectionButtons}</aside><div class="sheet-viewport"><div id="sheetPages" class="sheet-pages ${layout==='columns'?'column-mode':''}">${renderPages(song)}</div><p class="note">Use the oversized ↑ ↓ buttons to step through the sheet. On a phone, <b>Columns</b> stacks the sheet left and right for larger Sinhala text; <b>Page</b> preserves its original layout.</p></div></div>
 <div class="reader-tools"><button class="btn big-btn" onclick="backToSession()">≡ Song list</button><button class="btn big-btn ${done?'btn-cyan':''}" onclick="markSong(${songIndex},${!done})">${done?'✓ Played':'☐ Mark played'}</button>${next?`<button class="btn btn-primary big-btn next-primary" onclick="nextSong()">Next song →<span class="next-preview">${textLink(next)} (${esc(next.key)})</span></button>`:`<button class="btn btn-gold big-btn next-primary" onclick="finishSession()">★ Finish session <span class="next-preview">Mark final song complete</span></button>`}</div>`}
 function renderPages(song){return song.sheet.map((pg,pi)=>{if(layout==='columns'&&!pg.singleColumn)return `<div class="page-note">SOURCE PAGE ${pg.page+1} · LEFT COLUMN</div><div class="column-pair"><div>${surface(pg,'left',pi)}</div><div><div class="page-note">SOURCE PAGE ${pg.page+1} · RIGHT COLUMN</div>${surface(pg,'right',pi)}</div></div>`;return `<div class="page-note">SOURCE PAGE ${pg.page+1}</div>${surface(pg,'full',pi)}`}).join('')}
@@ -96,7 +111,7 @@ function surface(pg,part,pi){
   if(t.x<x0-2||t.x>x0+width-2||t.y<pg.top||t.y>pg.bottom)return;
   const orig=originalChord(pg.page,t);
   if(!orig)return;
-  const unknown=orig==='?';const out=unknown?'?':transposeChord(orig,shift);
+  const unknown=orig==='?';const transposed=unknown?'?':transposeChord(orig,shift);const out=t.optional?'('+transposed+')':transposed;
   const x=Math.max(0,(t.x-x0)/width*100),y=Math.max(0,(t.y-pg.top)/height*100);
   const font=Math.max(.9,Math.min(2.65,(t.h+2)/width*100));
   const label=unknown?'Unrecognized chord — tap to enter the original':`${orig} becomes ${out}. Tap to correct original.`;

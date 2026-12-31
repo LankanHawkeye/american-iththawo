@@ -1,15 +1,25 @@
-AMERICAN ITHTHAWO — V13 CHORD DISPLAY UPDATE
+AMERICAN ITHTHAWO — VERSION 14
+Perfect (Ed Sheeran): reviewed black-chord transposition
 
-GitHub Pages: upload index.html, catalog.js, piano.html, and all files in assets/ to your repository root. Keep assets/ filenames and directory structure unchanged.
+HOW TO DEPLOY ON GITHUB PAGES
+Upload index.html, catalog.js, piano.html, README.txt, and all files in assets/ to the repository root. Maintain the assets/ directory as-is. Enable GitHub Pages from main / (root) if not already configured.
 
-Compared with V12:
-- A transposed notation page uses the new assets/*_transpose.webp versions with all original red/brown chord ink removed.
-- Recognized chord names appear GREEN and are transposed by +/- 1 semitone each tap.
-- Additional missing labels have been recovered conservatively by matching source glyphs.
-- When a chord cannot be recognized confidently, its location is marked by a GREEN '?' button. Tap the marker and enter the ORIGINAL chord (not transposed) to correct it. You can also tap any green chord to correct an inaccurate detection.
-- Those manual corrections are saved only in the current browser's local storage, not shared across devices. They are NOT written back to catalog.js.
-- Reset restores the original unchanged sheet image.
+UPDATING FROM VERSION 13
+Use the separate V13-to-V14 update-only ZIP. Replace index.html and catalog.js and the twelve sheet_5_12_* and sheet_5_13_* image assets. piano.html and all other song assets are unchanged.
 
-IMPORTANT: Automatic recognition is not comprehensive; 897 candidate symbols need manual review across all six sessions. Do not rely on unverified transposition during a live performance. The black/gray chord text in the two-page English 'Perfect' sheet is not recolored/transposed by the red-ink pass.
+WHAT CHANGED
+- Hand-checked the printed black-on-gray chord labels in both pages of Perfect from the original uploaded Session 1 PDF (pages 13–14).
+- 41 chords on the first notation page and 39 chords on the second; source key G major.
+- Fixed the prior recognition that mistook black lyrics for hundreds of unknown chord markers.
+- Built chord-free images for Perfect only. When transposing, only green replacement chords are shown, including slash bass chord D/F# and the optional (G).
+- Recovered the last chord progression on the first notation page, which was cut off previously.
+- Preserved all session cards, existing local played progress, and the separate MIDI Piano tab.
+- Migrated prior chord corrections for other songs to the V14 storage key, omitting obsolete Perfect corrections derived from the faulty recognition pass. V14 corrections are still private to the current browser.
 
-MIDI piano remains unchanged. Session/song identifiers and local progress are preserved.
+TRANSPOSE EXAMPLES
+Original G major: G, Em, C, D, D/F#.
++1 semitone (Ab major): Ab, Fm, Db, Eb, Eb/G.
++2 semitones (A major): A, F#m, D, E, E/G#.
+
+LIMITATIONS
+The revised Perfect chord positions were individually checked against the uploaded PDF and displayed successfully in generated image previews. Browser JavaScript parsed and the chord-transposition examples passed automated tests. Interactive playback and page rendering on a physical phone have not been tested. Other sessions still use the earlier image-recognition layer and may contain uncertain chords. Verify all transpositions before live performance.
